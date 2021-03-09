@@ -11,7 +11,7 @@ Once you've done this, go to [cloud.ibm.com/resources](https://cloud.ibm.com/res
 At this point, you should be at the picture below. Click on Services, then select Language Translator-XX.
 ![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/IBM-Setup/Selecting%20the%20New%20IBM%20Instance.PNG)
 
-Now open the plugin's folder on your Minecraft server, and open config.yml.
+Now go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
 Scroll down to this section:
 
 `  useWatsonTranslate: true `
