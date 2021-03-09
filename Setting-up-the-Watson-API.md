@@ -24,6 +24,6 @@ Scroll down to this section:
 Copy paste the information in the following picture from the Watson Instance to your config.yml:
 ![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/IBM-Setup/Getting%20the%20Credentials.PNG)
 
-Make sure that _**ONLY**_ `useWatsonTranslate` is set to `true`.
+Make sure that _**ONLY**_ `useWatsonTranslate` is set to `true`. Multiple translators cannot be enabled.
 
 And finally, restart your Minecraft server or reload the plugin.
