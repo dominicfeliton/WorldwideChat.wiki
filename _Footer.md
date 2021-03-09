@@ -1,0 +1,1 @@
+Navigate with the sidebar and explore the various ways to use this plugin.
