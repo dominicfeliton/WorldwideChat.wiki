@@ -16,7 +16,7 @@ Press the blue "Create Project" button on the right side of your screen. Call it
 After pressing the create button, it may take a minute for your project to appear. Once it does, you'll be greeted with something like this:
 ![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/Google-Translate-Setup/New%20Google%20Cloud%20Project%20Homepage.PNG)
 
-## Setting up Billing Info (Optional?) 
+## Setting up Billing Info
 Scroll down until you see the "Getting Started" tab with a little graduation cap. Under this tab, press "Explore and enable APIs."
 ![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/Google-Translate-Setup/Explore%20And%20Enable%20APIs.PNG)
 
