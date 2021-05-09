@@ -1,12 +1,6 @@
 # WorldwideChat Configuration
-#       _    _            _     _          _     _      _____ _           _   
-#      | |  | |          | |   | |        (_)   | |    /  __ \ |         | |  
-#      | |  | | ___  _ __| | __| |_      ___  __| | ___| /  \/ |__   __ _| |_ 
-#      | |/\| |/ _ \| '__| |/ _` \ \ /\ / / |/ _` |/ _ \ |   | '_ \ / _` | __|    - by 3xpl0itz
-#      \  /\  / (_) | |  | | (_| |\ V  V /| | (_| |  __/ \__/\ | | | (_| | |_ 
-#       \/  \/ \___/|_|  |_|\__,_| \_/\_/ |_|\__,_|\___|\____/_| |_|\__,_|\__|
 
-General:
+## General:
   
   # Change the prefix that appears next to messages sent by this plugin.
   # Default is "WWC" or "Default" to use the built-in prefix.
@@ -26,7 +20,7 @@ General:
   # Default is 86400 (seconds), or 1 day.
   updateCheckerDelay: 86400
   
-Chat:
+## Chat:
 
   # Send chat notification on user login if they are still translating.
   # Set to true to enable, and false to disable.
@@ -40,7 +34,7 @@ Chat:
   # Default is "true" for enable.
   sendPluginUpdateChat: true
   
-Translator:
+## Translator:
 
   # Please Note: YOU CAN ONLY HAVE ONE TRANSLATOR ENABLED AT A TIME.
 
