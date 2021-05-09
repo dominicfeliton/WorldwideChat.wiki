@@ -42,7 +42,9 @@
 | /wwcts Gamer445 | Toggles Gamer445's ability to translate all signs by right-clicking on them. |
 | /wwctb | Toggles your ability to translate books by right-clicking while holding them.|
 | /wwctb Gamer445 | Toggles Gamer445's ability to translate all written books by right-clicking while holding them. |
+| /wwcrl | Clears your existing rate limit. |
 | /wwcrl 5 | Sets your own rate limit to 5 seconds per translation. |
+| /wwcrl Gamer445 | Clears Gamer445's existing rate limit. |
 | /wwcrl Gamer445 5 | Sets Gamer445's rate limit to 5 seconds per translation. |
 | /wwcs | Gets your stats.|
 | /wwcs Gamer445 | Gets Gamer445's stats. |
