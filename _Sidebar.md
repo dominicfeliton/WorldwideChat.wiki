@@ -1,23 +1,23 @@
 # Commands & Permissions
-### [Commands & Permissions](Commands-&-Permissions)	 	
+ [Commands & Permissions](Commands-&-Permissions)	 	
 
 # Plugin Configuration Files	
-### [All Plugin Configuration Files](All-Plugin-Configuration-Files)
+ [All Plugin Configuration Files](All-Plugin-Configuration-Files)
 
-### [Explained + Default config.yml](Default-Explained-config.yml)	
+ [Explained + Default config.yml](Default-Explained-config.yml)	
 
 # Setting up Translation APIs	
-### [IBM Watson](Setting-up-the-Watson-API)	
+ [IBM Watson](Setting-up-the-Watson-API)	
 
-### [Google Translate](Setting-up-the-Google-Translate-API)	
+ [Google Translate](Setting-up-the-Google-Translate-API)	
 
-### [Amazon Translate](Setting-up-the-Amazon-Translate-API)	
+ [Amazon Translate](Setting-up-the-Amazon-Translate-API)	
 
 # Using Translation APIs
-### [Using IBM Watson](Using-the-Watson-API)	
+ [Using IBM Watson](Using-the-Watson-API)	
 
-### [Using Google Translate](Using-the-Google-Translate-API)
+ [Using Google Translate](Using-the-Google-Translate-API)
 
-### [Using Amazon Translate](Using-the-Amazon-Translate-API)
+ [Using Amazon Translate](Using-the-Amazon-Translate-API)
 
   
