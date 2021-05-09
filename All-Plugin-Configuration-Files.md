@@ -1,6 +1,6 @@
 ## Plugin Configuration Files
 ### config.yml
-config.yml is where the "main" settings of the plugin go. There is an explanation for each option inside the file.
+config.yml is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/3xpl0itz/WorldwideChat/wiki/Default-Explained-config.yml).
 ### messages-XX.yml
 messages-XX.yml is where all plugin messages are stored. XX is the internal lang code.
 ## /corrupted/
