@@ -1,4 +1,4 @@
-# Using the Google Translate
+# Using the Google Translate API
 The Google Translate API supports **many** languages as both sources and outputs. [Here is the official full list.](https://cloud.google.com/translate/docs/languages)
 
 ## Free plan limitations
