@@ -20,6 +20,11 @@
   # Default is 86400 (seconds), or 1 day.
   updateCheckerDelay: 86400
   
+  # The delay between each user data save, so that writes/reads to the filesystem are limited.
+  # Must be a minimum of 10 seconds so that you don't accidentally write every second to your FS.
+  # Default is 7200, or every 2 hours.
+  syncUserDataDelay: 7200  
+
 ## Chat:
 
   # Send chat notification on user login if they are still translating.
