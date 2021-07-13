@@ -21,7 +21,7 @@
   updateCheckerDelay: 86400
   
   # The delay between each user data save, so that writes/reads to the filesystem are limited.
-  # Must be a minimum of 10 seconds so that you don't accidentally write every second to your FS.
+  # Must be a minimum of 10 seconds so that you don't accidentally write excess data to your filesystem.
   # Default is 7200, or every 2 hours.
   syncUserDataDelay: 7200  
 
