@@ -71,7 +71,7 @@
   # EX: If you are closest to US East (Ohio), you would type (us-east-2) without the parenthesis after amazonRegion.
   
   # Set the number of phrases to be stored in the "translation cache."
-  # This cache will store your X most translated phrases. This might be faster if:
+  # This cache will store your X most translated phrases. This is a good idea if:
   # Your ping times to a translation server are trash OR you have a fast machine with plenty of resources + RAM.
   # Set to 0 to disable this feature, in case you think it is negatively affecting your performance.
   # I would not recommend setting this above a couple hundred, especially if you have less performant hardware.
