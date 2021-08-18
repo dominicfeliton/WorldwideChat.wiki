@@ -23,7 +23,13 @@
   # The delay between each user data save, so that writes/reads to the filesystem are limited.
   # Must be a minimum of 10 seconds so that you don't accidentally write excess data to your filesystem.
   # Default is 7200, or every 2 hours.
-  syncUserDataDelay: 7200  
+  syncUserDataDelay: 7200
+  
+  # Internal debug mode mostly used for an easier time with this plugin's development.
+  # Can also be requested to be enabled if a developer needs more information about a crash/problem.
+  # Besides these two specific use cases, this option should NEVER be set to true.
+  # Default is "false" for disabled.
+  enableDebugMode: false  
 
 ## Chat:
 
