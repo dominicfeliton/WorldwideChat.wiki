@@ -6,6 +6,8 @@
 
  [Explained + Default config.yml](Default-Explained-config.yml)	
 
+ [Explained + Default messages-XX.yml](Default-Explained-messages-XX.yml)
+
 # Setting up Translation APIs	
  [IBM Watson](Setting-up-the-Watson-API)	
 
