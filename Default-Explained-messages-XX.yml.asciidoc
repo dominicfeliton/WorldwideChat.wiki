@@ -1,0 +1,17 @@
+# WorldwideChat Per-Language Messages Configuration (v1.5.0)
+
+## Overrides:
+
+  # Add overrides to default WorldwideChat messages from the Messages section. These overrides will persist across plugin updates.
+  # You can either add them with the Chat section of /wwcc, or just use the following format:
+  wwcExampleMessage: 'Overriden message! This will display over the corresponding default entry below.'
+
+## Messages:
+
+  # This section gets changed with almost every plugin update. If you want to change a message here permanently, add an override in the section above.
+  # Any changes you make here will not persist for long! There is nothing here for you.
+
+## DoNotTouchThis:
+
+  # As the section name says, don't touch anything in here. Just don't, there is no point.
+    
