@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.5.0)
+# WorldwideChat Main Configuration (v1.5.5)
 
 ## General:
   
@@ -85,10 +85,15 @@
   translatorCacheSize: 100
   
   # Global rate limit the translator, in seconds (no decimals.) 
-  # Unlike the "worldwidechat.ratelimit.####" permission per player, this will apply serverwide.
+  # Unlike the "worldwidechat.ratelimit.####" permission per player, this will apply server-wide.
   # To whitelist people from all rate limits including this one, give them the permission "worldwidechat.ratelimit.exempt"
   # The default is 0, or disabled.
   rateLimit: 0
+
+  # Defines how long a message can be in characters. Anything longer will not be translated.
+  # This applies server-wide.
+  # The default is 255, or 255 chars.
+  messageCharLimit: 255
 
   # Maximum number of errors your translation service can encounter live before this plugin disables it and requires further action from admins.
   # This is helpful if an API key expires while the plugin is still running, connection is flaky, etc...
@@ -99,5 +104,7 @@
   # This is to prevent any possible server lag if our connection with the translation service is flaky/unreliable/timing out for whatever reason.
   # The default is 7.
   maxResponseTime: 7
+
+  
   
   # The End! For now...:)
