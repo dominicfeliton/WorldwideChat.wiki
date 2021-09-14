@@ -1,4 +1,4 @@
-# Commands and Permissions (v1.5.0)
+# Commands and Permissions (v1.5.5)
 ## Player commands
 `[required argument]    (optional argument)`
 
@@ -12,6 +12,7 @@
 | /wwcts (playerName) | worldwidechat.wwcts |  wwctranslatesign, translatesign  | Enables sign translation for you or another player. |
 | /wwctb (playerName) | worldwidechat.wwctb |  wwctranslatebook, translatebook  | Enables written book translation for you or another player. |
 | /wwcti (playerName) | worldwidechat.wwcti |  wwctranslateitem, translateitem  | Enables item translation for you or another player. |
+| /wwcte (playerName) | worldwidechat.wwcte |  wwctranslateentity, translateentity  | Enables entity translation for you or another player. |
 | /wwctrl (playerName) (delay) | worldwidechat.wwctrl    |  wwctranslateratelimit, translateratelimit  | Sets a rate limit for the specified user. |
 | /wwcs (playerName) | worldwidechat.wwcs    |  wwctranslatestats, translatestats  | Fetches translation stats for a certain player. |
 
@@ -24,6 +25,7 @@
 | worldwidechat.wwctb.otherplayers         | Lets you use /wwctb (playerName) rather than just on yourself.         |
 | worldwidechat.wwcts.otherplayers         | Lets you use /wwcts (playerName) rather than just on yourself.         |
 | worldwidechat.wwcti.otherplayers         | Lets you use /wwcti (playerName) rather than just on yourself.         |
+| worldwidechat.wwcte.otherplayers         | Lets you use /wwcte (playerName) rather than just on yourself.         |
 | worldwidechat.ratelimit.### | Sets a ratelimit on a specified user or group with this permission, with the ### being the time, in seconds, between translations. |
 | worldwidechat.ratelimit.exempt | Exempts a user or group from rate limits, both personally and globally. |
 
@@ -46,6 +48,8 @@
 | /wwctb Gamer445 | Toggles Gamer445's ability to translate all written books by right-clicking while holding them. |
 | /wwcti | Toggles your ability to translate items by right-clicking while holding them.|
 | /wwcti Gamer445 | Toggles Gamer445's ability to translate all items by right-clicking while holding them. |
+| /wwcte | Toggles your ability to translate entities by right-clicking on them.|
+| /wwcte Gamer445 | Toggles Gamer445's ability to translate entities by right-clicking on them. |
 | /wwctrl | Clears your existing rate limit. |
 | /wwctrl 5 | Sets your own rate limit to 5 seconds per translation. |
 | /wwctrl Gamer445 | Clears Gamer445's existing rate limit. |
