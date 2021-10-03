@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.5.5)
+# WorldwideChat Main Configuration (v1.6.0)
 
 ## General:
   
