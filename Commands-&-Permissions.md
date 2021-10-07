@@ -27,6 +27,7 @@
 | worldwidechat.wwcts.otherplayers         | Lets you use /wwcts (playerName) rather than just on yourself.         |
 | worldwidechat.wwcti.otherplayers         | Lets you use /wwcti (playerName) rather than just on yourself.         |
 | worldwidechat.wwcte.otherplayers         | Lets you use /wwcte (playerName) rather than just on yourself.         |
+| worldwidechat.wwctc.otherplayers         | Lets you use /wwctc (playerName) rather than just on yourself.         |
 | worldwidechat.ratelimit.### | Sets a ratelimit on a specified user or group with this permission, with the ### being the time, in seconds, between translations. |
 | worldwidechat.ratelimit.exempt | Exempts a user or group from rate limits, both personally and globally. |
 
