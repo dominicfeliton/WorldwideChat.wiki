@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.6.0)
+# WorldwideChat Main Configuration (v1.6.5)
 
 ## General:
   
@@ -33,7 +33,7 @@
 
 ## Chat:
 
-  # Send chat notification on user login if they are still translating.
+  # Send chat notification on user login if they are still actively translating.
   # Set to true to enable, and false to disable.
   # Default is "true" for enable.
   sendTranslationChat: true
