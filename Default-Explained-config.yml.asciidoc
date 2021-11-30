@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.6.5)
+# WorldwideChat Main Configuration (v1.7.0)
 
 ## General:
   
@@ -38,6 +38,11 @@
   # Default is "true" for enable.
   sendTranslationChat: true
   
+  # Send chat notification if a translation fails.
+  # Set true to enable, and false to disable.
+  # Default is "true" for enable.
+  sendFailedTranslationChat: true
+
   # Send chat notification if there is an update available to the plugin.
   # If the user is not OP or doesn't have the "worldwidechat.chatupdate" permission,
   # this message won't send whether this option is enabled or disabled.
