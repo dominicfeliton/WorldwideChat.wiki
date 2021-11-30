@@ -1,4 +1,4 @@
-# WorldwideChat Per-Language Messages Configuration (v1.6.5)
+# WorldwideChat Per-Language Messages Configuration (v1.7.0)
 
 ## Overrides:
 
