@@ -68,24 +68,24 @@
   # Set to "false" to not use it.
   # The default is true.
   useWatsonTranslate: true
-  watsonAPIKey: 
-  watsonURL:
+  watsonAPIKey: watson_key_goes_here
+  watsonURL: watson_site_goes_here
   
   # Google Translate Configuration: Change to true to enable, and fill out the required information below.
   # Has a more restrictive "free" plan compared to Watson, but may be more accurate.
   # useGoogleTranslate is default "false," meaning it is not used. 
   # Set to "true" to use it, but make sure every other translator is set to false.
   useGoogleTranslate: false
-  googleTranslateAPIKey:
+  googleTranslateAPIKey: google_translate_key_goes_here
   
   # Amazon Translate Configuration: Change to true to enable, and fill out the required information below.
   # An alternative to both IBM Watson and Google Translate.
   # useAmazonTranslate is default "false," meaning it is not used.
   # Set to "true" to use it, but make sure every other translator is set to false.
   useAmazonTranslate: false
-  amazonAccessKey:
-  amazonSecretKey:
-  amazonRegion: 
+  amazonAccessKey: amazon_translate_key_goes_here
+  amazonSecretKey: amazon_translate_secret_goes_here
+  amazonRegion: amazon_region_goes_here
   # For amazonRegion, choose the region closest to your server and type the corresponding code.
   # https://docs.aws.amazon.com/general/latest/gr/rande.html
   # EX: If you are closest to US East (Ohio), you would type (us-east-2) without the parenthesis after amazonRegion.
