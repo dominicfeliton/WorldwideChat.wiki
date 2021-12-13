@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.7.0)
+# WorldwideChat Main Configuration (v1.8.0)
 
 ## General:
   
@@ -53,6 +53,11 @@
   # Set to true to enable, and false to disable.
   # Default is "true" for enable.
   sendPluginUpdateChat: true
+
+  # Incoming chat translations will have original messages attached as hover text.
+  # Set to true to enable this behavior, and false to disable it.
+  # Default is "true" for enable.
+  sendIncomingHoverTextChat: true
   
 ## Translator:
 
@@ -105,15 +110,8 @@
   messageCharLimit: 255
 
   # Maximum number of errors your translation service can encounter live before this plugin disables it and requires further action from admins.
-  # This is helpful if an API key expires while the plugin is still running, connection is flaky, etc...
+  # This is helpful if an API key expires while the plugin is still running, connection is poor, etc...
   # The default is 5.
   errorLimit: 5
-
-  # Maximum response time translators have before a request expires and throws an error.
-  # This is to prevent any possible server lag if our connection with the translation service is flaky/unreliable/timing out for whatever reason.
-  # The default is 7.
-  maxResponseTime: 7
-
-  
   
   # The End! For now...:)
