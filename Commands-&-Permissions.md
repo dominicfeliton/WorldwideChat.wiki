@@ -1,4 +1,4 @@
-# Commands and Permissions (v1.7.0)
+# Commands and Permissions (v1.8.0)
 ## Player commands
 `[required argument]    (optional argument)`
 
@@ -13,7 +13,8 @@
 | /wwctb (playerName) | worldwidechat.wwctb |  wwctranslatebook, translatebook  | Enables written book translation for you or another player. |
 | /wwcti (playerName) | worldwidechat.wwcti |  wwctranslateitem, translateitem  | Enables item translation for you or another player. |
 | /wwcte (playerName) | worldwidechat.wwcte |  wwctranslateentity, translateentity  | Enables entity translation for you or another player. |
-| /wwctc (playerName) | worldwidechat.wwctc |  wwctranslatechat, translatechat  | Enables chat translation for you or another player. |
+| /wwctci (playerName) | worldwidechat.wwctci |  wwctranslatechatincoming, translatechatincoming  | Enables incoming chat translation for you or another player. |
+| /wwctco (playerName) | worldwidechat.wwctco |  wwctranslatechatoutgoing, translatechatoutgoing  | Enables outgoing chat translation for you or another player. |
 | /wwctrl (playerName) (delay) | worldwidechat.wwctrl    |  wwctranslateratelimit, translateratelimit  | Sets a rate limit for the specified user. |
 | /wwcs (playerName) | worldwidechat.wwcs    |  wwctranslatestats, translatestats  | Fetches translation stats for a certain player. |
 
@@ -27,7 +28,8 @@
 | worldwidechat.wwcts.otherplayers         | Lets you use /wwcts (playerName) rather than just on yourself.         |
 | worldwidechat.wwcti.otherplayers         | Lets you use /wwcti (playerName) rather than just on yourself.         |
 | worldwidechat.wwcte.otherplayers         | Lets you use /wwcte (playerName) rather than just on yourself.         |
-| worldwidechat.wwctc.otherplayers         | Lets you use /wwctc (playerName) rather than just on yourself.         |
+| worldwidechat.wwctci.otherplayers         | Lets you use /wwctci (playerName) rather than just on yourself.         | 
+| worldwidechat.wwctco.otherplayers         | Lets you use /wwctco (playerName) rather than just on yourself.         |
 | worldwidechat.ratelimit.### | Sets a ratelimit on a specified user or group with this permission, with the ### being the time, in seconds, between translations. |
 | worldwidechat.ratelimit.exempt | Exempts a user or group from rate limits, both personally and globally. |
 
@@ -52,8 +54,10 @@
 | /wwcti Gamer445 | Toggles Gamer445's ability to translate all items by right-clicking while holding them. |
 | /wwcte | Toggles your ability to translate entities by right-clicking on them.|
 | /wwcte Gamer445 | Toggles Gamer445's ability to translate entities by right-clicking on them. |
-| /wwctc | Toggles your ability to translate chat by right-clicking on them.|
-| /wwctc Gamer445 | Toggles Gamer445's ability to translate chat by right-clicking on them. |
+| /wwctci | Toggles your ability to translate incoming chat.|
+| /wwctci Gamer445 | Toggles Gamer445's ability to translate incoming chat. |
+| /wwctco | Toggles your ability to translate outgoing chat.|
+| /wwctco Gamer445 | Toggles Gamer445's ability to translate outgoing chat. |
 | /wwctrl | Clears your existing rate limit. |
 | /wwctrl 5 | Sets your own rate limit to 5 seconds per translation. |
 | /wwctrl Gamer445 | Clears Gamer445's existing rate limit. |
