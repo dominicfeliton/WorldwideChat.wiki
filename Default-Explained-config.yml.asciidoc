@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.9.0)
+# WorldwideChat Main Configuration (v1.10.0)
 
 ## General:
   
@@ -29,11 +29,59 @@
   # Default is 7200, or every 2 hours.
   syncUserDataDelay: 7200
   
+  # The time given to asynchronous tasks before they are aborted.
+  # Specific async tasks such as translations are given less time.
+  # This option should generally not be modified unless you are debugging a problem with the plugin.
+  # Must be a minimum of 7 seconds or more.
+  # Default is 7 seconds.
+  fatalAsyncTaskTimeout: 7
+
   # Internal debug mode mostly used for an easier time with this plugin's development.
   # Can also be requested to be enabled if a developer needs more information about a crash/problem.
   # Besides these two specific use cases, this option should NEVER be set to true.
   # Default is "false" for disabled.
   enableDebugMode: false  
+
+## Storage:
+
+  # Enable or disable SQL with the current settings.
+  # Set to true to enable, and false to disable.
+  # Default is "false" for disabled.
+  useSQL: false
+
+  # The SQL hostname to use when attempting to connect.
+  # Default is "localhost".
+  sqlHostname: localhost
+
+  # The SQL port to use when attempting to connect.
+  # Default is 3306.
+  sqlPort: 3306
+
+  # The SQL database name to use when attempting to connect.
+  # Default is "cooldatabase".
+  sqlDatabaseName: cooldatabase
+
+  # The SQL username to use when attempting to connect.
+  # Default is "root".
+  sqlUsername: root
+
+  # The SQL password to use when attempting to connect.
+  # Default is "root".
+  sqlPassword: root
+
+  # Toggle whether to use SSL when attempting to connect to SQL.
+  # Set to true to enable, and false to disable.
+  # Default is false.
+  sqlUseSSL: false
+
+  # The list of additional arguments to use when attempting to connect to SQL.
+  # The format for each argument is KEY=VALUE.
+  # Must be in proper list format, such as:
+  # sqlOptionalArgs:
+  # - enableCoolFeatures=true
+  # - whoIsJoe
+  # Default is [].
+  sqlOptionalArgs: []
 
 ## Chat:
 
