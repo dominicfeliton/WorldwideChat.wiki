@@ -2,7 +2,8 @@
 
 ## General:
   
-  # Change the prefix that appears next to messages sent by this plugin. Conventional color codes are supported.
+  # Change the prefix that appears next to messages sent by this plugin. 
+  # Conventional color codes are supported.
   # Default is "WWC" or "Default" to use the built-in prefix.
   prefixName: WWC
   
@@ -157,7 +158,7 @@
   # The default is 255, or 255 chars.
   messageCharLimit: 255
 
-  # Maximum number of errors your translation service can encounter live before this plugin disables it and requires further action from admins.
+  # Maximum number of fatal errors your translation service can encounter before WWC disables itself.
   # This is helpful if an API key expires while the plugin is still running, connection is poor, etc...
   # The default is 5.
   errorLimit: 5
