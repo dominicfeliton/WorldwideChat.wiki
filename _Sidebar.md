@@ -15,11 +15,15 @@
 
  [Amazon Translate](Setting-up-the-Amazon-Translate-API)	
 
+ [Libre Translate](Setting-up-the-Libre-Translate-API)
+
 # Using Translation APIs
  [Using IBM Watson](Using-the-Watson-API)	
 
  [Using Google Translate](Using-the-Google-Translate-API)
 
  [Using Amazon Translate](Using-the-Amazon-Translate-API)
+
+ [Using Libre Translate](Using-the-Libre-Translate-API)
 
   
