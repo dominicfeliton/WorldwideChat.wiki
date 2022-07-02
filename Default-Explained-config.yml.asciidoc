@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.10.0)
+# WorldwideChat Main Configuration (v1.12.0)
 
 ## General:
   
@@ -90,11 +90,6 @@
   # Set to true to enable, and false to disable.
   # Default is "true" for enable.
   sendTranslationChat: true
-  
-  # Send chat notification if a translation fails.
-  # Set true to enable, and false to disable.
-  # Default is "true" for enable.
-  sendFailedTranslationChat: true
 
   # Send chat notification if there is an update available to the plugin.
   # If the user is not OP or doesn't have the "worldwidechat.chatupdate" permission,
@@ -138,6 +133,15 @@
   # For amazonRegion, choose the region closest to your server and type the corresponding code.
   # https://docs.aws.amazon.com/general/latest/gr/rande.html
   # EX: If you are closest to US East (Ohio), you would type (us-east-2) without the parenthesis after amazonRegion.
+
+  # Libre Translate Configuration: Change to true to enable, and fill out the required information below. 
+  # An open-sourced alternative to cloud-based translation services; you can either use a free online instance of Libre or use your own 
+  # Set to "true" to use it, but make sure every other translator is set to false.
+  # If you do not need an API key, make sure that libreAPIKey is set to none.
+  useLibreTranslate: false
+  libreAPIKey: none
+  libreURL: libre_url_goes_here
+  # Example of valid libreURL value: https://libretranslate.de
   
   # Set the number of phrases to be stored in the "translation cache."
   # This cache will store your X most translated phrases. This is a good idea if:
