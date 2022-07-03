@@ -13,7 +13,7 @@ At this point, you should be at the picture below. Click on Services, then selec
 
 ## Enabling Watson Translate in WorldwideChat
 
-Now go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
+Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
 Scroll down to this section:
 
 `  useWatsonTranslate: true `
