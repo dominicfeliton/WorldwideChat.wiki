@@ -18,7 +18,7 @@ Get all available AWS regions with [this list](https://docs.aws.amazon.com/gener
 Once you've picked a region closest to you, write down its corresponding code.
 (EX: If you are closest to US East (Ohio), you would type us-east-2.)
 
-# Enabling Amazon Translate in WorldwideChat
+## Enabling Amazon Translate in WorldwideChat
 
 If you do not want to use /wwcc, you can add these values manually:
 
