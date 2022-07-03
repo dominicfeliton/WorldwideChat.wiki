@@ -1,0 +1,7 @@
+# Using the Libre Translate API
+The Libre Translate API supports quite a few languages as both sources and outputs, but generally not as many as cloud-based ones such as Amazon. You can view the languages that your respective Libre Translate instance supports by typing `<libreURL>/languages`. 
+
+_[Here is an example result from libretranslate.de](https://libretranslate.de/languages)._
+
+## No Limitations
+If the site does not require an API key or you have an API key, you'll generally have full access to the API's features, but you may be rate limited if your server has a high player count using WorldwideChat. Consider buying an API key from [libretranslate.com](https://libretranslate.com/) to get more support for such a configuration. 
