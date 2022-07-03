@@ -12,6 +12,7 @@ At this point, you should be at the picture below. Click on Services, then selec
 ![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/IBM-Setup/Selecting%20the%20New%20IBM%20Instance.PNG)
 
 ## Enabling Watson Translate in WorldwideChat
+_**If you do not want to use /wwcc, you can add these values manually:**_
 
 Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
 Scroll down to this section:
