@@ -32,6 +32,9 @@ Go to [this](https://cloud.google.com/docs/authentication/api-keys) page and fol
 ![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/Google-Translate-Setup/Google%20Cloud%20API%20Key%20ONLY.PNG)
 
 ## Enabling Google Translate in WorldwideChat
+
+**_If you do not want to use /wwcc, you can add these values manually:_**
+
 Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
 Scroll down to this section:
 
