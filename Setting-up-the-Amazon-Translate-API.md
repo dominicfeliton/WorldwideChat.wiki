@@ -19,7 +19,7 @@ Once you've picked a region closest to you, write down its corresponding code.
 (EX: If you are closest to US East (Ohio), you would type us-east-2.)
 
 ## Enabling Amazon Translate in WorldwideChat
-If you do not want to use /wwcc, you can add these values manually:
+_**If you do not want to use /wwcc, you can add these values manually:**_
 
 Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
 Scroll down to this section:
