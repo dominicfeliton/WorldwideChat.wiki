@@ -18,7 +18,11 @@ Get all available AWS regions with [this list](https://docs.aws.amazon.com/gener
 Once you've picked a region closest to you, write down its corresponding code.
 (EX: If you are closest to US East (Ohio), you would type us-east-2.)
 
-Now go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
+# Enabling Amazon Translate in WorldwideChat
+
+If you do not want to use /wwcc, you can add these values manually:
+
+Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
 Scroll down to this section:
 
 `  useAmazonTranslate: true `
