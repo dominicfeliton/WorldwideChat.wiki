@@ -4,4 +4,4 @@ The Libre Translate API supports quite a few languages as both sources and outpu
 _[Here is an example result from libretranslate.de](https://libretranslate.de/languages)._
 
 ## No Limitations
-If the site does not require an API key or you have an API key, you'll generally have full access to the API's features, but you may be rate limited if your server has a higher number of players that are using WorldwideChat. Consider buying an API key from a site such as [libretranslate.com](https://libretranslate.com/), or running your own LibreTranslate instance on dedicated hardware to get more support for such a configuration. 
+If the site does not require an API key or you have an API key, you'll generally have full access to the API's features, but you may be rate limited if your server has a higher number of players that are using WorldwideChat. Consider buying an API key from a site such as [libretranslate.com](https://libretranslate.com/), or running your own LibreTranslate instance on dedicated hardware to have proper support for such a configuration. 
