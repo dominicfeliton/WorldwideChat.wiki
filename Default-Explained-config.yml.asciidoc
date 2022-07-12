@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.12.0)
+# WorldwideChat Main Configuration (v1.13.0)
 
 ## General:
   
@@ -32,10 +32,11 @@
   
   # The time given to asynchronous tasks before they are aborted.
   # Specific async tasks such as translations are given less time.
+  # This also controls timeout times of storage options such as MongoDB and SQL.
   # This option should generally not be modified unless you are debugging a problem with the plugin.
   # Must be a minimum of 7 seconds or more.
-  # Default is 7 seconds.
-  fatalAsyncTaskTimeout: 7
+  # Default is 10 seconds.
+  fatalAsyncTaskTimeout: 10
 
   # Internal debug mode mostly used for an easier time with this plugin's development.
   # Can also be requested to be enabled if a developer needs more information about a crash/problem.
@@ -80,9 +81,43 @@
   # Must be in proper list format, such as:
   # sqlOptionalArgs:
   # - enableCoolFeatures=true
-  # - whoIsJoe
+  # - whoIsJoe=noIdea
   # Default is [].
   sqlOptionalArgs: []
+
+  # Enable or disable MongoDB with the current settings.
+  # Set to true to enable, and false to disable.
+  # Default is "false" for disabled.
+  useMongoDB: false
+
+  # The MongoDB hostname to use when attempting to connect.
+  # Default is "localhost".
+  mongoHostname: localhost
+
+  # The MongoDB port to use when attempting to connect.
+  # Default is 27017.
+  mongoPort: 
+
+  # The MongoDB database name to use when attempting to connect.
+  # Default is "cooldatabase".
+  mongoDatabaseName: cooldatabase
+
+  # The MongoDB username to use when attempting to connect.
+  # Default is "admin".
+  mongoUsername: admin
+
+  # The MongoDB password to use when attempting to connect.
+  # Default is "password".
+  mongoPassword: password
+
+  # The list of additional arguments to use when attempting to connect to MongoDB.
+  # The format for each argument is KEY=VALUE.
+  # Must be in proper list format, such as:
+  # mongoOptionalArgs:
+  # - enableCoolFeatures=true
+  # - whoIsJoe=noIdea
+  # Default is [].
+  mongoOptionalArgs: []
 
 ## Chat:
 
