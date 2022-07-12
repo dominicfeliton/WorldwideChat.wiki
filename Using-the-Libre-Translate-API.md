@@ -1,5 +1,5 @@
 # Using the Libre Translate API
-The Libre Translate API supports quite a few languages as both sources and outputs, but generally not as many as cloud-based ones such as Amazon. You can view the languages that your respective Libre Translate instance supports by typing `<libreURL>/languages`. 
+The Libre Translate API supports quite a few languages as both sources and outputs, but generally not as many as cloud-based ones such as Amazon. You can view the languages that your respective Libre Translate instance supports by entering the following url format into your browser: `<libreURL>/languages`. 
 
 _[Here is an example result from libretranslate.de](https://libretranslate.de/languages)._
 
