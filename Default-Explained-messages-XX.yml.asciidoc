@@ -13,5 +13,5 @@
 
 ## DoNotTouchThis:
 
-  # As the section name says, don't touch anything in here. Just don't, there is no point.
+  # As the section name says, don't touch anything in here. This section is used for version control and changing the version to something other than the default will simply be overwritten on the next WWC reload. 
     
