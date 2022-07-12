@@ -3,9 +3,9 @@
 config.yml is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/3xpl0itz/WorldwideChat/wiki/Default-Explained-config.yml).
 ### messages-XX.yml
 messages-XX.yml is where all plugin messages are stored. XX is the internal lang code. An explanation for configurable options can be found [here](https://github.com/3xpl0itz/WorldwideChat/wiki/Default-Explained-messages-XX.yml).
-## /data/
+## /data/ 
 ### ${PLAYER_UUID}.yml
-Where data on each player who is actively translating is stored. Allows for settings per player persistence across server reboots, restarts, and reloads.
-## /stats/
+Where data on each player who is actively translating is stored. Allows for settings per player persistence across server reboots, restarts, and reloads. Note that this folder goes unused if using one of the provided storage options such as SQL or MongoDB.
+## /stats/       
 ### ${PLAYER_UUID}.yml
-Where statistics (/wwcs) regarding each player who has ever used WWC is stored. Can be cleared by simply deleting the desired file and reloading the plugin.
+Where statistics (/wwcs) regarding each player who has ever used WWC is stored. Can be cleared by simply deleting the desired file and reloading the plugin. Note that this folder goes unused if using one of the provided storage options such as SQL or MongoDB.
