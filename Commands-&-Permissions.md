@@ -1,4 +1,4 @@
-# Commands and Permissions (v1.13.0)
+# Commands and Permissions (v1.14.0)
 ## Player commands
 `[required argument]    (optional argument)`
 
