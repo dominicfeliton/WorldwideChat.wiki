@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.14.0)
+# WorldwideChat Main Configuration (v1.14.6)
 
 ## General:
   
@@ -207,5 +207,15 @@
   # This is helpful if an API key expires while the plugin is still running, connection is poor, etc...
   # The default is 5.
   errorLimit: 5
+
+  # List of phrases to check for when your selected translator encounters an error.
+  # If an error contains one of these phrases, the error will simply be ignored and the original text will be sent to the user (untranslated).
+  # Adding "*" to this list will cause WorldwideChat to ignore all translator errors.
+  # To report ALL translator errors, set this value to [].
+  # The default list includes the three phrases below.
+  errorsToIgnore:
+  - "confidence"
+  - "same as target"
+  - "detect the source language"
   
   # The End! For now...:)
