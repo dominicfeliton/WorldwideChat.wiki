@@ -19,6 +19,10 @@
 
  [DeepL Translate](Setting-up-the-DeepL-Translate-API)
 
+ [Azure Translate](Setting-up-the-Azure-Translate-API)
+
+ [Systran Translate](Setting-up-the-Systran-Translate-API)
+
 # Using Translation APIs
  [Using IBM Watson](Using-the-Watson-API)	
 
@@ -29,4 +33,8 @@
  [Using Libre Translate](Using-the-Libre-Translate-API)
 
  [Using DeepL Translate](Using-the-DeepL-Translate-API)
+
+ [Using Azure Translate](Using-the-Azure-Translate-API)
+
+ [Using Systran Translate](Using-the-Systran-Translate-API)
   
