@@ -11,7 +11,7 @@ Afterwards, search for ```Translator``` and click on the service with the Blue i
 
 TODO ADD PICTURE
 
-Finally, press the ```create``` button. Once you're on this page, simply choose a region close to your server and a unique name (you can click through the rest:)
+Finally, press the ```create``` button. Once you're on this page, simply choose a region close to your server and a unique name + resource group (you can click through the rest:)
 
 TODO ADD PICTURE
 
