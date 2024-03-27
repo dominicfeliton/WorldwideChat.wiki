@@ -19,9 +19,9 @@ _**If you do not want to use /wwcc, you can add these values manually:**_
 Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml. 
 Scroll down to this section:
 
-`useSystranTranslate: true `
+`  useSystranTranslate: true `
 
-`systranAPIKey: ` (<---- Paste your Systran API key one space after the colon.)
+`  systranAPIKey: ` (<---- Paste your Systran API key one space after the colon.)
 
 Make sure that _**ONLY**_ `useSystranTranslate` is set to `true`. Multiple translators cannot be enabled.
 
