@@ -179,10 +179,27 @@
   # Example of valid libreURL value: https://libretranslate.de
 
   # DeepL Translate Configuration: Change to true to enable, and fill out the required information below. 
-  # A free translation API that is often considered more accurate in some cases than many other popular translation services
+  # A free translation API that is often considered more accurate in some cases than many other popular translation services.
   # Set to "true" to use it, but make sure every other translator is set to false.
   useDeepLTranslate: false
   deepLAPIKey: deepl_key_goes_here
+
+  # Azure Translate Configuration: Change to true to enable, and fill out the required information below.
+  # Microsoft's competitor to Amazon/Watson/Google Translate. Accurate with a notably low ping.
+  # Has a nice free tier!
+  # Set to "true" to use it, but make sure every other translator is set to false.
+  useAzureTranslate: false
+  azureRegion: azure_region_goes_here
+  azureAPIKey: azure_key_goes_here
+  # Example of valid Azure region: westus2. This will be given to you by Azure.
+  # More valid regions: https://azuretracks.com/2021/04/current-azure-region-names-reference/
+
+  # Systran Translate Configuration: Change to true to enable, and fill out the required information below.
+  # An independent company that competes with Amazon/Watson/Azure/Google/etc. Accurate but may have a higher ping.
+  # Has a full-access 14-day free trial with no credit card required.
+  # Set to "true" to use it, but make sure every other translator is set to false.
+  useSystranTranslate: false
+  systranAPIKey: systran_key_goes_here
   
   # Set the number of phrases to be stored in the "translation cache."
   # This cache will store your X most translated phrases. This is a good idea if:
