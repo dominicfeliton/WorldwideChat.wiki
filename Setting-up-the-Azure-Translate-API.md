@@ -33,7 +33,7 @@ Scroll down to this section:
 
 `  useAzureTranslate: true `
 
-`  azureRegion: ` (<---- https://azuretracks.com/2021/04/current-azure-region-names-reference/ Find your region under the Name column)
+`  azureRegion: ` (<---- https://azuretracks.com/2021/04/current-azure-region-names-reference/ Find your region under the ```Name``` column)
 
 `  azureAPIKey: ` (<---- Paste your Azure API key one space after the colon.)
 
