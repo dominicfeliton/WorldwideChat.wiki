@@ -5,23 +5,23 @@ Setting up this API is not too tricky. First, create an account at [azure.micros
 
 Next, click on the ```Create a Resource``` button when greeted with this page on login:
 
-TODO ADD PICTURE
+![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Azure-Translate-Setup/Azure-Create-Resource.png)
 
 Afterwards, search for ```Translator``` and click on the service with the Blue icon made by Microsoft. If you're prompted with ways to use the service, choose the 12-month free trial option.
 
-TODO ADD PICTURE
+![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Azure-Translate-Setup/Azure-Translator-Search.png)
 
 Finally, press the ```create``` button. Once you're on this page, simply choose a region close to your server and a unique name + resource group (you can click through the rest:)
 
-TODO ADD PICTURE
+![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Azure-Translate-Setup/Azure-Create-Review.png)
 
 To find your API key, click on the hamburger (3 horizontal lines) in the top left, followed by ```Dashboard```:
 
-TODO ADD PICTURE
+![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Azure-Translate-Setup/Azure-Dashboard-Hamburger.png)
 
 Click on your Translator service until you get to this screen, where you can then click on ```Click here to manage keys```:
 
-TODO ADD PICTURE
+![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Azure-Translate-Setup/Azure-Translator-Keys.png)
 
 You can use either key 1 or key 2 for WorldwideChat.
 
