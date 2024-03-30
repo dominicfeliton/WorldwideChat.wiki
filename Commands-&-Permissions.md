@@ -17,7 +17,7 @@
 | /wwctco (playerName) | worldwidechat.wwctco |  wwctranslatechatoutgoing, translatechatoutgoing  | Enables outgoing chat translation for you or another player. |
 | /wwctrl (playerName) (delay) | worldwidechat.wwctrl    |  wwctranslateratelimit, translateratelimit  | Sets a rate limit for the specified user. |
 | /wwcs (playerName) | worldwidechat.wwcs    |  wwctranslatestats, translatestats  | Fetches translation stats for a certain player. |
-| /wwcd [cache] (clear) | worldwidechat.wwcd    |  wwcdebug, translatedebug  | Debug command with multiple functions, especially allows for cache manipulation without reloading. |
+| /wwcd [cache/convert] (clear/yes) | worldwidechat.wwcd    |  wwcdebug, translatedebug  | Debug command with multiple functions, especially allows for cache manipulation without reloading. |
 
 
 ## Extra Permissions
@@ -67,3 +67,5 @@
 | /wwcs Gamer445 | Gets Gamer445's stats. |
 | /wwcd cache | Gets contents of the translation cache. |
 | /wwcd cache clear | Clears translation cache. |
+| /wwcd convert | Checks if your SQL database is using an inefficient, older structure. |
+| /wwcd convert yes | Converts/upgrades your SQL database if it is using an inefficient, older structure. |
