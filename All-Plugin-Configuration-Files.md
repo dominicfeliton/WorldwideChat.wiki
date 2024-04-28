@@ -1,4 +1,4 @@
-# Plugin Configuration Files (v1.15.0)
+# Plugin Configuration Files (v1.16.0)
 ### config.yml
 config.yml is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/3xpl0itz/WorldwideChat/wiki/Default-Explained-config.yml).
 ### messages-XX.yml
@@ -9,3 +9,6 @@ Where data on each player who is actively translating is stored. Allows for sett
 ## /stats/       
 ### ${PLAYER_UUID}.yml
 Where statistics (/wwcs) regarding each player who has ever used WWC is stored. Can be cleared by simply deleting the desired file and reloading the plugin. Note that this folder goes unused if using one of the provided storage options such as SQL or MongoDB.
+## /cache/
+### ${RANDOM_UUID}.yml
+Where each cache term is saved as a yml file if togglePersistentCache is set to true in config.yml. Can be cleared with /wwcd cache clear, or ignored entirely by changing togglePersistentCache to false.
