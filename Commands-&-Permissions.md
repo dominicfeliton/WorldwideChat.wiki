@@ -9,7 +9,7 @@
 | /wwcc | worldwidechat.wwcc    |  wwcconfiguration, translateconfiguration  | Opens up the Configuration GUI. |
 | /wwcg (language-in) (language-out) | worldwidechat.wwcg |    wwcglobal, gtranslate    | Enables chat translation to another language globally.             |
 | /wwct (playerName) (language-in) (language-out)  | worldwidechat.wwct |   wwctranslate, translate   | Enables chat translation to a certain language, either for you or a specific player.                                               |
-| /wwcl (playerName) (localization-code)  | worldwidechat.wwcl |   wwclocalize, translatelocalize   | Sets your localization for this plugin (ignores server default in config.yml)                                              |
+| /wwcl (playerName) (language)  | worldwidechat.wwcl |   wwclocalize, translatelocalize   | Sets your localization for this plugin (ignores server default in config.yml)                                              |
 | /wwcts (playerName) | worldwidechat.wwcts |  wwctranslatesign, translatesign  | Enables sign translation for you or another player. |
 | /wwctb (playerName) | worldwidechat.wwctb |  wwctranslatebook, translatebook  | Enables written book translation for you or another player. |
 | /wwcti (playerName) | worldwidechat.wwcti |  wwctranslateitem, translateitem  | Enables item translation for you or another player. |
