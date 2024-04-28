@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.15.0)
+# WorldwideChat Main Configuration (v1.16.0)
 
 ## General:
   
@@ -234,5 +234,11 @@
   - "confidence"
   - "same as target"
   - "detect the source language"
+
+  # Enable the persistent cache.
+  # This means that all cache content will persist after a reload.
+  # You can clear this manually or with /wwcd cache clear.
+  # The default value is false.
+  enablePersistentCache: false
   
   # The End! For now...:)
