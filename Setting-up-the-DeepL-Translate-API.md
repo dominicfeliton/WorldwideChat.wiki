@@ -5,15 +5,15 @@ Setting up this API is extremely easy. First, create an account at [deepl.com](h
 
 Next, click on the API tab when greeted with this page on login:
 
-![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/DeepL-Translate-Setup/DeepLFirstPage.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/DeepL-Translate-Setup/DeepLFirstPage.png)
 
 Afterwards, click on the `Sign up for free` button and enter any necessary information (see picture below). Note that the free API will not charge your credit card on file; upgrading to the Pro version will, however.
 
-![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/DeepL-Translate-Setup/DeepLSignUpForFree.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/DeepL-Translate-Setup/DeepLSignUpForFree.png)
 
 Finally, go to this page in [the account tab, under summary](https://www.deepl.com/account/summary). Scrolling down will give you the API key you need for this plugin:
 
-![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/DeepL-Translate-Setup/DeepLAPIKey.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/DeepL-Translate-Setup/DeepLAPIKey.png)
 
 Once you've obtained this API key, you can move on to enabling the translator with /wwcc.
 
