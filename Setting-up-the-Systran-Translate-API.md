@@ -5,11 +5,11 @@ Setting up this API is easy. First, create an account at [systransoft.com](https
 
 Next, click on the ```My Account``` tab after clicking on the top-most right button (a person in a circle):
 
-![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Systran-Translate-Setup/Systran-My-Account.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/Systran-Translate-Setup/Systran-My-Account.png)
 
 Finally, scrolling down on the ```My Account``` page will allow you to create the API key you need for this plugin:
 
-![](https://github.com/BadSkater0729/WorldwideChat/blob/main/wiki/Systran-Translate-Setup/Systran-Create-Key.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/Systran-Translate-Setup/Systran-Create-Key.png)
 
 Once you've obtained this API key, you can move on to enabling the translator with /wwcc.
 
