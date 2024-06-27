@@ -20,7 +20,7 @@ _This table was copied from https://github.com/LibreTranslate/LibreTranslate/edi
 ## Enabling Libre Translate in WorldwideChat
 _**If you do not want to use /wwcc, you can add these values manually:**_
 
-Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml. 
+Go to the WorldwideChat plugin folder, and open config.yml. 
 Scroll down to this section:
 
 `  useLibreTranslate: true `
