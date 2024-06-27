@@ -7,10 +7,10 @@ Make sure your account is successfully created by signing in as a root user.
 
 Next, [go to the IAM Dashboard](https://console.aws.amazon.com/iam/home?#/home).
 Click "My access key" under Quick links on the right side of the webpage.
-![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/Amazon-Translate-Setup/My%20access%20key%20quick%20link.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/Amazon-Translate-Setup/My%20access%20key%20quick%20link.png)
 
 Finally, click on access keys and "Create New Access Key." The information it gives you once this is done will be your access key and secret key, which you can put into the config entry below.
-![](https://github.com/3xpl0itz/WorldwideChat/blob/main/wiki/Amazon-Translate-Setup/Create%20new%20access%20key.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/Amazon-Translate-Setup/Create%20new%20access%20key.png)
 
 Now that you have your access and secret keys, you need to pick an amazon region closest to you.
 Get all available AWS regions with [this list](https://docs.aws.amazon.com/general/latest/gr/rande.html).
