@@ -1,1 +1,1 @@
-# Welcome to the WorldwideChat wiki! 
+# Welcome to the WorldwideChat Wiki!
