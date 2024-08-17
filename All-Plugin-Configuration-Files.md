@@ -1,4 +1,4 @@
-# Plugin Configuration Files (v1.17.1)
+# Plugin Configuration Files (v1.18.0)
 ### config.yml
 config.yml is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-config.yml).
 ### messages-XX.yml
