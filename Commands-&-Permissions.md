@@ -51,6 +51,8 @@
 | /wwct Gamer445 English es | Converts all of Gamer445's chat in English to Spanish. |
 | /wwcl en | Sets your localization to en. |
 | /wwcl Gamer445 es | Sets Gamer445's localization to es. |
+| /wwcl | Resets your localization to the server default. |
+| /wwcl Gamer445 | Resets Gamer445's localization to the server default. |
 | /wwcts | Toggles your ability to translate signs by right-clicking on them.|
 | /wwcts Gamer445 | Toggles Gamer445's ability to translate all signs by right-clicking on them. |
 | /wwctb | Toggles your ability to translate books by right-clicking while holding them.|
