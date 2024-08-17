@@ -1,6 +1,16 @@
 # Plugin Configuration Files (v1.18.0)
 ### config.yml
 config.yml is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-config.yml).
+### blacklist.yml
+blacklist.yml is a simple list of words that, if detected in a translation, will be blocked by WorldwideChat. You can define this manually:
+```
+bannedWords:
+  - test
+  - crap
+  - hello
+```
+
+Or use `/wwcc`.
 ### messages-XX.yml
 messages-XX.yml is where all plugin messages are stored. XX is the internal lang code, which is determined by pluginLang in config.yml. An explanation for configurable options can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-messages-XX.yml).
 ## /data/ 
