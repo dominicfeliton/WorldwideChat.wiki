@@ -1,3 +1,7 @@
+# **DEPRECATED!**
+
+# **THIS TRANSLATOR IS DEPRECATED. PLEASE CONSIDER USING AN ALTERNATIVE OPTION.**
+
 # Using the Watson API
 The Watson API supports 25+ languages as both sources and outputs. [Here is the official full list.](https://cloud.ibm.com/docs/language-translator?topic=language-translator-translation-models)
 
