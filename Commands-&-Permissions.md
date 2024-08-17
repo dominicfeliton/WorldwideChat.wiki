@@ -1,4 +1,4 @@
-# Commands and Permissions (v1.17.1)
+# Commands and Permissions (v1.18.0)
 ## Player commands
 `[required argument]    (optional argument)`
 
@@ -18,7 +18,7 @@
 | /wwctco (playerName) | worldwidechat.wwctco |  wwctranslatechatoutgoing, translatechatoutgoing  | Enables outgoing chat translation for you or another player. |
 | /wwctrl (playerName) (delay) | worldwidechat.wwctrl    |  wwctranslateratelimit, translateratelimit  | Sets a rate limit for the specified user. |
 | /wwcs (playerName) | worldwidechat.wwcs    |  wwctranslatestats, translatestats  | Fetches translation stats for a certain player. |
-| /wwcd [cache/checkdb] (clear) | worldwidechat.wwcd    |  wwcdebug, translatedebug  | Debug command with multiple functions, especially allows for cache manipulation without reloading. |
+| /wwcd [cache/checkdb/save/debugenv] (clear/_none_/_none_/enable,disable) | worldwidechat.wwcd    |  wwcdebug, translatedebug  | Debug command with multiple functions, especially allows for cache manipulation without reloading. |
 
 
 ## Extra Permissions
@@ -72,3 +72,6 @@
 | /wwcd cache | Gets contents of the translation cache. |
 | /wwcd cache clear | Clears translation cache. |
 | /wwcd checkdb | Checks if your SQL database is using an inefficient, older structure. (Automatic conversion is no longer supported.) |
+| /wwcd save | Force saves your translators/player records to the current database. |
+| /wwcd debugenv enable | Enables the debug environment. |
+| /wwcd debugenv disable | Disables the debug environment. |
