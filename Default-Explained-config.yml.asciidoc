@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.17.1)
+# WorldwideChat Main Configuration (v1.18.0)
 
 ## General:
   
@@ -137,6 +137,48 @@
   # Set to true to enable this behavior, and false to disable it.
   # Default is "true" for enable.
   sendIncomingHoverTextChat: true
+
+  # Outgoing chat translations will have original messages attached as hover text.
+  # Set to true to enable this behavior, and false to disable it.
+  # Keep in mind that this will ONLY WORK if separateChatChannel.force is set to true.
+  # Default is "true" for enable.
+  sendOutgoingHoverTextChat: true
+
+  # Enables the blacklist (blacklist.yml), meaning that any translations with words in this blacklist will be blocked.
+  # Default is "false" for disable.
+  enableBlacklist: false
+
+  # Enables Vault support with plugins such as LuckPerms.
+  # This will not work if you don't have Vault + a compatible permissions plugin installed.
+  # Default is "true" for enable.
+  useVault: true
+
+  # Sets the event priority of the chat listener used by WorldwideChat.
+  # This usually comes in handy when you have a conflicting chat plugin.
+  # Default is "HIGHEST". Valid values are [LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR]. LOWEST means WorldwideChat runs BEFORE any other plugin, whereas MONITOR means it runs AFTER every other plugin.
+  chatListenerPriority: HIGHEST
+
+  # The section for the separate chat channel that WorldwideChat emulates.
+  # By default this is only used for incoming messages (/wwctci).
+  separateChatChannel:
+    ###
+    # The icon used by WorldwideChat to show that this message was translated. It appears to the left of all messages sent by the plugin.
+    # Default is "globe", or a purple tinted globe emoticon. Color codes are supported.
+    icon: globe
+    ###
+    # The format used by WorldwideChat to show that this message was translated.
+    # These three variables are included by default: {prefix}, {username}, {suffix}. 
+    # Prefix/suffix only work if you have Vault installed.
+    # To use custom PlaceholderAPI variables, add them with percentages/%% instead of curly braces.
+    # The default is "{prefix}{username}{suffix}:".
+    format: "{prefix}{username}{suffix}:"
+    ###
+    # Forces any and all translation messages to be sent via WorldwideChat's channel exclusively. 
+    # Outgoing and incoming messages will always be formatted. This also means that sendOutgoingHoverTextChat will function.
+    # This should guarantee compatibility with other chat plugins, but the downside is that these plugins will not be able to see messages sent by WorldwideChat.
+    # Use this if you 1) prefer uniformity between outgoing/incoming message formats or 2) if chatListenerPriority and useVault do not fix compatibility with your respective chat plugin.
+    # Default is "false" for disable.
+    force: false
   
 ## Translator:
 
