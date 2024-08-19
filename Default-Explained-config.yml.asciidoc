@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.18.0)
+# WorldwideChat Main Configuration (v1.18.5)
 
 ## General:
   
@@ -43,6 +43,11 @@
   # Besides these two specific use cases, this option should NEVER be set to true.
   # Default is "false" for disabled.
   enableDebugMode: false  
+
+  # Syncs the localization of a new user's Minecraft client to WorldwideChat's /wwcl.
+  # Also detects if a user switches Minecraft localizations and adjusts accordingly.
+  # Default is "true" for enabled.
+  syncUserLocalization: true
 
 ## Storage:
 
@@ -168,10 +173,17 @@
     ###
     # The format used by WorldwideChat to show that this message was translated.
     # These three variables are included by default: {prefix}, {username}, {suffix}. 
-    # Prefix/suffix only work if you have Vault installed.
+    # You can also use {local:localNameFromWWC} to use any localization that this plugin provides.
+    # Prefix/suffix only work if you have Vault installed. Color codes are supported.
     # To use custom PlaceholderAPI variables, add them with percentages/%% instead of curly braces.
-    # The default is "{prefix}{username}{suffix}:".
+    # The default is "{prefix}{username}{suffix}:". 
     format: "{prefix}{username}{suffix}:"
+    ###
+    # The hover format attached by WorldwideChat onto incoming/outgoing translations.
+    # Same rules apply as format. Color codes are supported, default variables + Vault + PlaceholderAPI, etc.
+    # Keep in mind that this will only take effect if either outgoing or incoming chat hover text is enabled.
+    # The default is "&o{local:wwcOrigHover}:".
+    hoverFormat: "&o{local:wwcOrigHover}:"
     ###
     # Forces any and all translation messages to be sent via WorldwideChat's channel exclusively. 
     # Outgoing and incoming messages will always be formatted. This also means that sendOutgoingHoverTextChat will function.
