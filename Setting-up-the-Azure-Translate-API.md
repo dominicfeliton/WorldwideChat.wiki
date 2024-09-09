@@ -1,4 +1,3 @@
-# Setting up and using the Azure Translate API
 This API is the sixth translate API supported by WorldwideChat. It has (from my testing) a very quick response time and a generous free tier. The quality of its translations are also well above average.
 
 Setting up this API is not too tricky. First, create an account at [azure.microsoft.com](https://azure.microsoft.com/en-us/free/). 
