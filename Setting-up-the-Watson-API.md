@@ -2,7 +2,6 @@
 
 # **THIS TRANSLATOR IS DEPRECATED. PLEASE CONSIDER USING AN ALTERNATIVE OPTION.**
 
-# Setting up and using the Watson API
 The Watson API is the first API to be supported by WorldwideChat, and has the best free plan.
 
 ## Creating an IBM Account
