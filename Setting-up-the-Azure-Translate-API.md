@@ -28,7 +28,7 @@ You can use either key 1 or key 2 for WorldwideChat.
 ## Enabling Azure in WorldwideChat
 _**If you do not want to use /wwcc, you can add these values manually:**_
 
-Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml. 
+Go to the WorldwideChat plugin folder on your Minecraft server, and open `config.yml`. 
 Scroll down to this section:
 
 `  useAzureTranslate: true `
