@@ -18,7 +18,7 @@ Keep in mind that the model you pick MUST support Structured Outputs. You can fi
 ## Enabling ChatGPT in WorldwideChat
 _**If you do not want to use /wwcc, you can add these values manually:**_
 
-Go to the WorldwideChat plugin folder, and open config.yml. 
+Go to the WorldwideChat plugin folder, and open `config.yml`. 
 Scroll down to this section:
 
 ` useChatGPT: true `
