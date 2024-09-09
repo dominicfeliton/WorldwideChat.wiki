@@ -1,4 +1,3 @@
-# Setting up and using the DeepL Translate API
 This API is the fifth translate API supported by WorldwideChat. While not having the capability to be locally hosted like Libre Translate, many argue that this service is one of the most accurate and free translators out there. 
 
 Setting up this API is extremely easy. First, create an account at [deepl.com](https://deepl.com). 
