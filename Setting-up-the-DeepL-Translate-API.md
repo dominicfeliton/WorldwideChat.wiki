@@ -20,7 +20,7 @@ Once you've obtained this API key, you can move on to enabling the translator wi
 ## Enabling DeepL in WorldwideChat
 _**If you do not want to use /wwcc, you can add these values manually:**_
 
-Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml. 
+Go to the WorldwideChat plugin folder on your Minecraft server, and open `config.yml`. 
 Scroll down to this section:
 
 `  useDeepLTranslate: true `
