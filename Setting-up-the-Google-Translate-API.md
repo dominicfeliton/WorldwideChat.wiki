@@ -35,7 +35,7 @@ Go to [this](https://cloud.google.com/docs/authentication/api-keys) page and fol
 
 **_If you do not want to use /wwcc, you can add these values manually:_**
 
-Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
+Go to the WorldwideChat plugin folder on your Minecraft server, and open `config.yml`.
 Scroll down to this section:
 
 `  useGoogleTranslate: true `
