@@ -1,4 +1,3 @@
-# Setting up and using the Amazon Translate API
 The Amazon Translate API is the third translate API to be supported by WorldwideChat. It's perfect for people who actively use or prefer AWS. 
 
 ## Creating an AWS Account
