@@ -1,4 +1,3 @@
-# Setting up and using Ollama
 Ollama is the ninth service supported by WorldwideChat. It allows you to build your own translation service, similar to Libre Translate. The other major upside is that you can simply swap models on a whim if you gain access to more advanced hardware. This is great for both privacy enthusiasts and people who already have the necessary equipment.
 
 Llama is one of the most capable models (made by Meta) that can be ran on your local machine. We use a fine-tuned version of llama 3.1 by default that supports Structured JSON outputs. The model we default to is [Hermes 3, a finetune of Llama 3.1](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B). 
