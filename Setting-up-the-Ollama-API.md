@@ -21,7 +21,9 @@ If you want to use Ollama, please follow their installation guides for your curr
 
 On all three platforms, open your respective command interpreter and run two commands:
   - `ollama serve` - Starts an Ollama instance accessible to your local machine. If you need a more advanced setup, please consult the documentation above. 
-  - `ollama pull <modelname>` - Pulls the model that you are currently using. If you don't run this command, Ollama will return an error and tell you to do this. Our current model is `finalend/hermes-3-llama-3.1:8b` - make sure you write this down for `ollamaModel`.
+  - `ollama pull <modelname>` - Pulls the model that you are currently using. If you don't run this command, Ollama will return an error and tell you to do this. Our current model is `finalend/hermes-3-llama-3.1:8b` - make sure you write this down for `ollamaModel`. **You only have to run this command once!**
+
+![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/Amazon-Translate-Setup/My%20access%20key%20quick%20link.png)
 
 Ollama is now ready for requests! The default URL to access it is `http://localhost:11434` - make sure you write this down for `ollamaURL`. Note that this will **not** work without the `http://` prefix!
 
@@ -33,9 +35,9 @@ Scroll down to this section:
 
 ` useOllama: true `
 
-` ollamaURL: ` (<---- Paste your access key one space after the colon)
+` ollamaURL: ` (<---- Paste your URL one space after the colon)
 
-` ollamaModel: ` (<---- Paste your secret key one space after the colon)
+` ollamaModel: ` (<---- Paste your selected model one space after the colon)
 
 Make sure that _**ONLY**_ `useOllama` is set to `true`. Multiple translators cannot be enabled.
 
