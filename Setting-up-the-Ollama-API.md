@@ -22,7 +22,7 @@ On all three platforms, open your respective command interpreter and run two com
   - `ollama serve` - Starts an Ollama instance accessible to your local machine. If you need a more advanced setup, please consult the documentation above. 
   - `ollama pull <modelname>` - Pulls the model that you are currently using. If you don't run this command, Ollama will return an error and tell you to do this. Our current model is `finalend/hermes-3-llama-3.1:8b` - make sure you write this down for `ollamaModel`. **You only have to run this command once!**
 
-![](https://github.com/dominicfeliton/WorldwideChat/blob/main/wiki/Amazon-Translate-Setup/My%20access%20key%20quick%20link.png)
+![](https://github.com/dominicfeliton/WorldwideChat/blob/c0731864f2425f53024865e62cf0d8c4078a511b/wiki/Ollama-Setup/Ollama-Pull.png)
 
 Ollama is now ready for requests! The default URL to access it is `http://localhost:11434` - make sure you write this down for `ollamaURL`. Note that this will **not** work without the `http://` prefix!
 
