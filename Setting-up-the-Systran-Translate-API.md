@@ -1,4 +1,3 @@
-# Setting up and using the Systran Translate API
 This API is the seventh translate API supported by WorldwideChat. Has a 14-day full-access free-trial with reasonable pricing, and its translations are quality. Especially ideal for somebody who does not want to go with a classic AWS/Azure/Google backend.
 
 Setting up this API is easy. First, create an account at [systransoft.com](https://www.systransoft.com/free-trial/). 
