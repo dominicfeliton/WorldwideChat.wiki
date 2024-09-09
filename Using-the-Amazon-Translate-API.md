@@ -1,4 +1,3 @@
-# Using the Amazon Translate API
 The Amazon Translate API supports many languages as both sources and outputs. [Here is the official full list.](https://docs.aws.amazon.com/translate/latest/dg/what-is.html#what-is-languages)
 
 ## Free tier limitations
