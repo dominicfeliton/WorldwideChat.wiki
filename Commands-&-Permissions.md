@@ -35,6 +35,7 @@
 | worldwidechat.wwctco.otherplayers         | Lets you use /wwctco (playerName) rather than just on yourself.         |
 | worldwidechat.ratelimit.### | Sets a ratelimit on a specified user or group with this permission, with the ### being the time, in seconds, between translations. |
 | worldwidechat.ratelimit.exempt | Exempts a user or group from rate limits, both personally and globally. |
+| worldwidechat.blacklist.exempt | Exempts a user or group from the blacklist. |
 
 ## Command Examples
 | Command                    | Description              |
