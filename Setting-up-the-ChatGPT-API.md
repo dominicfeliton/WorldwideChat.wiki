@@ -1,4 +1,3 @@
-# Setting up and using the ChatGPT API 
 This API is the eighth translator API supported by WorldwideChat. I don't think that ChatGPT needs much introduction, but it's the most popular and one of the first widely-used LLMs with over **100 million users**. Its latest iteration, `4o`, is extremely capable and cost-efficient. You can also go with `4o-mini` if you're on a tighter budget, but the quality of your translations may be significantly reduced.
 
 With that said, let's get into it. First create an [account with OpenAI](https://platform.openai.com/signup/):
