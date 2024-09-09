@@ -1,4 +1,3 @@
-# Setting up and using the Libre Translate API
 This API is the fourth translate API supported by WorldwideChat. It's perfect for people who want to avoid major tech giants such as Google and Amazon, and is often completely free. 
 
 Setting up this API is extremely straightforward. Because API keys are rarely required by this API (it is usually free, depending on what instance you use), you can simply copy the instance's URL and set the api key to "none". 
