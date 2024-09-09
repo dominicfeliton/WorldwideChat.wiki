@@ -259,6 +259,7 @@
   # This is because it supports strict JSON outputs which is very inconsistent with the default llama-3.1.
   # This default value may be changed as more capable models come along. This model runs well on my M1 Pro MBP with 16GB of RAM. 
   # If you're not using an Apple arm-powered device, you should definitely look into getting an NVIDIA GPU.
+  # As for the URL, the default one that Ollama uses is http://localhost:11434. Please make sure to include "http://"!
 
   # Systran Translate Configuration: Change to true to enable and fill out the required information below.
   # An independent company that competes with Amazon/Watson/Azure/Google/etc. Accurate but may have a higher ping.
