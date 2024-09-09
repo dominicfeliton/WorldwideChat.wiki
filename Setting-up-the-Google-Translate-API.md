@@ -1,4 +1,3 @@
-# Setting up and using the Google Translate API
 The Google Translate API is the second API to be supported by WorldwideChat, and may be more accurate than Watson.
 
 Warning: This tutorial may become a bit confusing when covering billing, as I myself would prefer not to pay for the Google Translate API and therefore am unsure of anything beyond what I have written here. If you want less confusing billing, use Watson. 
