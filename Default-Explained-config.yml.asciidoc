@@ -254,7 +254,7 @@
   # A free LLM provider that can be ran on your own hardware. A great alternative to Libre Translate.
   useOllama: false
   ollamaURL: ollama_url_goes_here
-  ollamaModel: thewindmom/hermes-3-llama-3.1-8b
+  ollamaModel: finalend/hermes-3-llama-3.1:8b
   # Generally, it is advised that you stick to the above model or its 70B/405B versions if you have more performant hardware. 
   # This is because it supports strict JSON outputs which is very inconsistent with the default llama-3.1.
   # This default value may be changed as more capable models come along. This model runs well on my M1 Pro MBP with 16GB of RAM. 
