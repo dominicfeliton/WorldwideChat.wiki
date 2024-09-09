@@ -30,7 +30,7 @@ Ollama is now ready for requests! The default URL to access it is `http://localh
 ## Enabling Ollama in WorldwideChat
 _**If you do not want to use /wwcc, you can add these values manually:**_
 
-Go to the WorldwideChat plugin folder on your Minecraft server, and open config.yml.
+Go to the WorldwideChat plugin folder on your Minecraft server, and open `config.yml`.
 Scroll down to this section:
 
 ` useOllama: true `
