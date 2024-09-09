@@ -1,0 +1,33 @@
+Please note that the below settings can be modified via `/wwcc.` 
+
+_These settings generally don't need to be modified unless you'd like more specialized behavior from your currently selected AI._
+
+# WorldwideChat AI Settings Configuration
+
+  ### Entries that you generally shouldn't touch
+  chatGPTDefaultSystemPrompt: Do not touch this entry! Your changes will be lost. This field changes between releases.
+  ollamaDefaultSystemPrompt: Do not touch this entry! Your changes will be lost. This field changes between releases.
+
+  # The entry to make changes to when you are modifying the AI system prompt for Ollama.
+  # If you would like to make changes but preserve our original prompt, add text below or after {default}. 
+  # If you would like to write your own prompt, simply delete {default} and use our prompt as inspiration.
+  # The default setting is "{default}".
+  ollamaOverrideSystemPrompt: {default}
+
+  # The entry to make changes to when you are modifying the AI system prompt for ChatGPT.
+  # If you would like to make changes but preserve our original prompt, add text below or after {default}. 
+  # If you would like to write your own prompt, simply delete {default} and use our prompt as inspiration.
+  # The default setting is "{default}".
+  chatGPTOverrideSystemPrompt: {default}
+
+  # The list of supported languages for your selected AI translator.
+  # By default, we use this page as reference: https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt
+  # Smaller Ollama models may not accurately support many of these languages.
+  # The default setting is a list of strings with each supported language code.
+  # On startup, WorldwideChat will map the native language/language name for each provided code (if it is present in our reference JSON).
+  supportedLangs:
+    - "am"
+    - "ar"
+    - "bg"
+    ...etc
+  
