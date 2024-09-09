@@ -8,7 +8,7 @@
 
  [Explained + Default config.yml](Default-Explained-config.yml)	
 
- [Explained + Default messages-XX.yml](Default-Explained-messages-XX.yml)
+ [Explained + Default messages-XX.yml](Default Explained messages‐XX.yml)
 
 # Setting up Translation APIs	
  [Amazon Translate](Setting-up-the-Amazon-Translate-API)
