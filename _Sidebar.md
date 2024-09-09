@@ -4,7 +4,7 @@
 # Plugin Configuration Files	
  [All Plugin Configuration Files](All-Plugin-Configuration-Files)
 
- [Explain + Default ai-settings.yml](AI-Settings-config.yml)
+ [Explain + Default ai-settings.yml](Default-Explained-ai-settings.yml)
 
  [Explained + Default config.yml](Default-Explained-config.yml)	
 
