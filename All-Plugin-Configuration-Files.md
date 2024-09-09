@@ -1,8 +1,10 @@
-# Plugin Configuration Files (v1.18.0)
+# Plugin Configuration Files (v1.19.0)
+### ai-settings.yml
+`ai-settings.yml` is where the internal configurations for LLM-powered translators are stored. An explanation for each option can be found [here](https://google.com).
 ### config.yml
-config.yml is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-config.yml).
+`config.yml` is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-config.yml).
 ### blacklist.yml
-blacklist.yml is a simple list of words that, if detected in a translation, will be blocked by WorldwideChat. You can define this manually:
+`blacklist.yml` is a simple list of words that, if detected in a translation, will be blocked by WorldwideChat. You can define this manually:
 ```
 bannedWords:
   - test
@@ -12,7 +14,7 @@ bannedWords:
 
 Or use `/wwcc`.
 ### messages-XX.yml
-messages-XX.yml is where all plugin messages are stored. XX is the internal lang code, which is determined by pluginLang in config.yml. An explanation for configurable options can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-messages-XX.yml).
+`messages-XX.yml` is where all plugin messages are stored. XX is the internal lang code, which is determined by pluginLang in config.yml. An explanation for configurable options can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-messages-XX.yml).
 ## /data/ 
 ### ${PLAYER_UUID}.yml
 Where data on each player who is actively translating is stored. Allows for settings per player persistence across server reboots, restarts, and reloads. Note that this folder goes unused if using one of the provided storage options such as SQL or MongoDB.
