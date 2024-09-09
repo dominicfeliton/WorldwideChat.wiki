@@ -23,9 +23,9 @@ _**If you do not want to use /wwcc, you can add these values manually:**_
 Go to the WorldwideChat plugin folder, and open config.yml. 
 Scroll down to this section:
 
-`  useLibreTranslate: true `
+` useLibreTranslate: true `
 
-`  libreAPIKey: ` (<---- Paste your libre API key one space after the colon. If you do not have one, type "none" (without the quotes).)
+` libreAPIKey: ` (<---- Paste your libre API key one space after the colon. If you do not have one, type "none" (without the quotes).)
 
 ` libreURL: ` (<---- Paste your libre url one space after the colon. For example, if I'm using libretranslate.de, I would type "https://libretranslate.de" (without the quotes).)
 
