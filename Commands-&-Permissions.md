@@ -50,8 +50,8 @@
 | /wwct en es | Converts all the English you chat to Spanish. |
 | /wwct Gamer445 en | Converts all of Gamer445's chat to English. |
 | /wwct Gamer445 English es | Converts all of Gamer445's chat in English to Spanish. |
-| /wwcl en | Sets your localization to en. |
-| /wwcl Gamer445 es | Sets Gamer445's localization to es. |
+| /wwcl en | Sets your localization to English. |
+| /wwcl Gamer445 es | Sets Gamer445's localization to Spanish. |
 | /wwcl | Resets your localization to the server default. |
 | /wwcl Gamer445 | Resets Gamer445's localization to the server default. |
 | /wwcts | Toggles your ability to translate signs by right-clicking on them.|
@@ -76,6 +76,6 @@
 | /wwcd cache clear | Clears translation cache. |
 | /wwcd checkdb | Checks if your SQL database is using an inefficient, older structure. (Automatic conversion is no longer supported.) |
 | /wwcd save | Force saves your translators/player records to the current database. |
-| /wwcd debugenv enable | Enables the debug environment. |
-| /wwcd debugenv disable | Disables the debug environment. |
-| /wwcd reset | Resets ALL data in WWC. There is almost never a point to running this... |
+| /wwcd debugenv enable | Enables the debug environment. (Generally never use this) |
+| /wwcd debugenv disable | Disables the debug environment. (Generally never use this) |
+| /wwcd reset | Resets ALL data in WWC. (There is almost never a point to running this...) |
