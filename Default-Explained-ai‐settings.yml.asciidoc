@@ -2,7 +2,7 @@ Please note that the below settings can be modified via `/wwcc.`
 
 _These settings generally don't need to be modified unless you'd like more specialized behavior from your currently selected AI._
 
-# WorldwideChat AI Settings Configuration (v1.19.0)
+# WorldwideChat AI Settings Configuration (v1.19.1)
 
   ### Entries that you generally shouldn't touch
   chatGPTDefaultSystemPrompt: Do not touch this entry! Your changes will be lost. This field changes between releases.
