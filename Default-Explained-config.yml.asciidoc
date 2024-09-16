@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.19.0)
+# WorldwideChat Main Configuration (v1.19.1)
 
 ## General:
   
@@ -48,6 +48,10 @@
   # Also detects if a user switches Minecraft localizations and adjusts accordingly.
   # Default is "true" for enabled.
   syncUserLocalization: true
+
+  # Enables sound effects in various WorldwideChat menus including /wwct, /wwcl, and /wwcr.
+  # Default is "true" for enabled. Set to false to disable all sound effects.
+  enableSounds: true
 
 ## Storage:
 
