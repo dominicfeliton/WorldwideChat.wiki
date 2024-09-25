@@ -1,4 +1,4 @@
-# Plugin Configuration Files (v1.19.1)
+# Plugin Configuration Files (v1.19.2)
 ### ai-settings.yml
 `ai-settings.yml` is where the internal configurations for LLM-powered translators are stored. An explanation for each option can be found [here](https://google.com).
 ### config.yml
