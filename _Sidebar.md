@@ -19,9 +19,7 @@
 
  [DeepL Translate](Setting-up-the-DeepL-Translate-API)
  
- [Google Translate](Setting-up-the-Google-Translate-API)
-
- [IBM Watson](Setting-up-the-Watson-API)			
+ [Google Translate](Setting-up-the-Google-Translate-API)		
 
  [Libre Translate](Setting-up-the-Libre-Translate-API)
 
@@ -39,8 +37,6 @@
  [Using DeepL Translate](Using-the-DeepL-Translate-API)
 
  [Using Google Translate](Using-the-Google-Translate-API)
-
- [Using IBM Watson](Using-the-Watson-API)	
 
  [Using Libre Translate](Using-the-Libre-Translate-API)
 
