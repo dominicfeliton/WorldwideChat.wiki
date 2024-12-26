@@ -1,4 +1,4 @@
-# Commands and Permissions (v1.19.2)
+# Commands and Permissions (v1.20.0)
 ## Player commands
 `[required argument]    (optional argument)`
 
@@ -10,10 +10,10 @@
 | /wwcg (language-in) (language-out) | worldwidechat.wwcg |    wwcglobal, gtranslate    | Enables chat translation to another language globally.             |
 | /wwct (playerName) (language-in) (language-out)  | worldwidechat.wwct |   wwctranslate, translate   | Enables chat translation to a certain language, either for you or a specific player.                                               |
 | /wwcl (playerName) (language)  | worldwidechat.wwcl |   wwclocalize, translatelocalize   | Sets your localization for this plugin (ignores server default in config.yml)                                              |
-| /wwcts (playerName) | worldwidechat.wwcts |  wwctranslatesign, translatesign  | Enables sign translation for you or another player. |
+| /wwcts (playerName) | worldwidechat.wwcts |  wwctranslatesign, translatesign  | Enables sign translation (includes DecentHolograms) for you or another player. |
 | /wwctb (playerName) | worldwidechat.wwctb |  wwctranslatebook, translatebook  | Enables written book translation for you or another player. |
 | /wwcti (playerName) | worldwidechat.wwcti |  wwctranslateitem, translateitem  | Enables item translation for you or another player. |
-| /wwcte (playerName) | worldwidechat.wwcte |  wwctranslateentity, translateentity  | Enables entity translation for you or another player. |
+| /wwcte (playerName) | worldwidechat.wwcte |  wwctranslateentity, translateentity  | Enables entity translation (includes Citizens' NPCs) for you or another player. |
 | /wwctci (playerName) | worldwidechat.wwctci |  wwctranslatechatincoming, translatechatincoming  | Enables incoming chat translation for you or another player. |
 | /wwctco (playerName) | worldwidechat.wwctco |  wwctranslatechatoutgoing, translatechatoutgoing  | Enables outgoing chat translation for you or another player. |
 | /wwctrl (playerName) (delay) | worldwidechat.wwctrl    |  wwctranslateratelimit, translateratelimit  | Sets a rate limit for the specified user. |
