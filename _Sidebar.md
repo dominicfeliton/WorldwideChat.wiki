@@ -1,4 +1,4 @@
-# Sidebar
+# Wiki Sidebar
 
 <details>
 <summary><strong>Commands & Permissions</strong></summary>
