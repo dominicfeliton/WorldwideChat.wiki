@@ -1,4 +1,4 @@
-# Wiki Sidebar
+# Quick Nav
 
 <details>
 <summary><strong>Commands & Permissions</strong></summary>
