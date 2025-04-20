@@ -1,4 +1,4 @@
-# WorldwideChat Main Configuration (v1.20.0)
+# WorldwideChat Main Configuration (v1.20.2)
 
 ## General:
   
@@ -156,6 +156,10 @@
   # Enables the blacklist (blacklist.yml), meaning that any translations with words in this blacklist will be blocked.
   # Default is "false" for disable.
   enableBlacklist: false
+
+  # Enables sending action bar progress indicators to players whenever a translation is requested.
+  # Default is "true" for enabled.
+  sendActionBar: true
 
   # Enables Vault support with plugins such as LuckPerms.
   # This will not work if you don't have Vault + a compatible permissions plugin installed.
