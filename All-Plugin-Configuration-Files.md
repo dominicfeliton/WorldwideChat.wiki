@@ -1,26 +1,48 @@
-# Plugin Configuration Files (v1.20.2)
-### ai-settings.yml
-`ai-settings.yml` is where the internal configurations for LLM-powered translators are stored. An explanation for each option can be found [here](https://google.com).
-### config.yml
-`config.yml` is where the "main" settings of the plugin go. An explanation for each option can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-config.yml).
-### blacklist.yml
+# Plugin Configuration Files (v1.50)
+
+## `ai-settings.yml`
+
+`ai-settings.yml` stores internal settings for LLM-powered translators, including ChatGPT, OpenAI Compatible, Ollama, and optional Guidelines AI prompts. An explanation for each option can be found on [Explained + Default ai-settings.yml](Default-Explained-ai‐settings.yml).
+
+## `config.yml`
+
+`config.yml` stores the main plugin settings. It controls storage, chat formatting, translator selection, rate limits, translation capacity, action-bar indicators, and GUI input behavior. An explanation for each option can be found on [Explained + Default config.yml](Default-Explained-config.yml).
+
+## `blacklist.yml`
+
 `blacklist.yml` is a simple list of words that, if detected in a translation, will be blocked by WorldwideChat. You can define this manually:
-```
+
+```yaml
 bannedWords:
   - test
   - crap
   - hello
 ```
 
-Or use `/wwcc`.
-### messages-XX.yml
-`messages-XX.yml` is where all plugin messages are stored. XX is the internal lang code, which is determined by pluginLang in config.yml. An explanation for configurable options can be found [here](https://github.com/dominicfeliton/WorldwideChat/wiki/Default-Explained-messages-XX.yml).
-## /data/ 
-### ${PLAYER_UUID}.yml
-Where data on each player who is actively translating is stored. Allows for settings per player persistence across server reboots, restarts, and reloads. Note that this folder goes unused if using one of the provided storage options such as *SQL or MongoDB.
-## /stats/       
-### ${PLAYER_UUID}.yml
-Where statistics (/wwcs) regarding each player who has ever used WWC is stored. Can be cleared by simply deleting the desired file and reloading the plugin. Note that this folder goes unused if using one of the provided storage options such as *SQL or MongoDB.
-## /cache/
-### ${RANDOM_UUID}.yml
-Where each cache term is saved as a yml file if togglePersistentCache is set to true in config.yml. Can be cleared with /wwcd cache clear or be ignored entirely by changing `togglePersistentCache` to false. Note that this folder also goes unused if using one of the provided storage options such as *SQL or MongoDB.
+You can also manage the blacklist from `/wwcc`.
+
+## `messages-XX.yml`
+
+`messages-XX.yml` stores plugin messages for a single localization. `XX` is the language code selected by `General.pluginLang` in `config.yml`. An explanation for configurable options can be found on [Explained + Default messages-XX.yml](Default-Explained-messages‐XX.yml).
+
+## `/data/`
+
+### `${PLAYER_UUID}.yml`
+
+Stores active player translation data when no external storage backend is enabled. This folder is not used for player data when SQL, PostgreSQL, or MongoDB storage is active.
+
+## `/stats/`
+
+### `${PLAYER_UUID}.yml`
+
+Stores `/wwcs` statistics for players who have used WorldwideChat when no external storage backend is enabled. These files can be deleted and then reloaded if you want to clear local YAML stats. This folder is not used for player stats when SQL, PostgreSQL, or MongoDB storage is active.
+
+## `/cache/`
+
+### `${RANDOM_UUID}.yml`
+
+Stores persistent cache entries when `Translator.enablePersistentCache` is set to `true` and no external storage backend is active. Cache entries can be cleared with `/wwcd cache clear`. This folder is not used for cache entries when SQL, PostgreSQL, or MongoDB storage is active.
+
+## Storage Migrations
+
+WorldwideChat normalizes SQL, PostgreSQL, and MongoDB storage automatically on startup. Use `/wwcd checkdb` to report the latest migration status. More details are available on [Storage and Migration Notes](Storage-and-Migration-Notes).

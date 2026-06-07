@@ -1,33 +1,190 @@
-Please note that the below settings can be modified via `/wwcc.` 
+Please note that many of the below settings can be modified via `/wwcc`.
 
-_These settings generally don't need to be modified unless you'd like more specialized behavior from your currently selected AI._
+These settings generally do not need to be modified unless you want specialized behavior from ChatGPT, OpenAI Compatible, Ollama, or Guidelines AI.
 
-# WorldwideChat AI Settings Configuration (v1.20.2)
+# WorldwideChat AI Settings Configuration (v1.50)
 
-  ### Entries that you generally shouldn't touch
-  chatGPTDefaultSystemPrompt: Do not touch this entry! Your changes will be lost. This field changes between releases.
-  ollamaDefaultSystemPrompt: Do not touch this entry! Your changes will be lost. This field changes between releases.
+## Prompt Defaults and Overrides
 
-  # The entry to make changes to when you are modifying the AI system prompt for Ollama.
-  # If you would like to make changes but preserve our original prompt, add text below or after {default}. 
-  # If you would like to write your own prompt, simply delete {default} and use our prompt as inspiration.
-  # The default setting is "{default}".
-  ollamaOverrideSystemPrompt: {default}
+WorldwideChat keeps default prompts in this file so newer plugin releases can update provider behavior safely. Entries ending in `DefaultPrompt` or `DefaultSystemPrompt` are managed by the plugin and may be refreshed when WorldwideChat reloads.
 
-  # The entry to make changes to when you are modifying the AI system prompt for ChatGPT.
-  # If you would like to make changes but preserve our original prompt, add text below or after {default}. 
-  # If you would like to write your own prompt, simply delete {default} and use our prompt as inspiration.
-  # The default setting is "{default}".
-  chatGPTOverrideSystemPrompt: {default}
+Use the matching override entries when you want to customize behavior. The default override value is `{default}`.
 
-  # The list of supported languages for your selected AI translator.
-  # By default, we use this page as reference: https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt
-  # Smaller Ollama models may not accurately support many of these languages.
-  # The default setting is a list of strings with each supported language code.
-  # On startup, WorldwideChat will map the native language/language name for each provided code (if it is present in our reference JSON).
-  supportedLangs:
-    - "am"
-    - "ar"
-    - "bg"
-    ...etc
-  
+- Keep `{default}` to use WorldwideChat's managed prompt.
+- Add text before or after `{default}` to extend the managed prompt.
+- Remove `{default}` only if you want to replace the managed prompt completely.
+
+`{guardrails}` is used inside AI provider prompts. WorldwideChat replaces it with the resolved guardrails prompt.
+
+For an admin-focused guide, see [Setting up AI Guardrails](Setting-up-AI-Guardrails).
+
+## Guardrails Prompt
+
+```yaml
+guardrailsDefaultPrompt: |
+  Translation guardrails:
+  - Swearing, profanity, vulgar words, and ordinary game insults are translatable unless they are rooted in hate or bigotry or otherwise clearly violate these guidelines.
+  - Do not perform broad moderation, toxicity scoring, or profanity filtering beyond deciding whether the message can be translated.
+  - Never censor, mask, replace, or partially block individual words; either translate the whole message or reject the whole message for Guidelines.
+  - Preserve Minecraft color codes such as &4, &l, &o, and &7.
+  - Never include emojis unless they are in the original message.
+
+guardrailsOverridePrompt: "{default}"
+```
+
+`guardrailsDefaultPrompt` defines the shared translation safety instructions used by AI translators and Guidelines AI.
+
+`guardrailsOverridePrompt` customizes those shared instructions. Leave it as `{default}` unless you have a specific translation policy to add.
+
+## ChatGPT Prompt
+
+```yaml
+chatGPTDefaultSystemPrompt: |
+  You are a JSON translation service for WorldwideChat.
+  ...
+
+chatGPTOverrideSystemPrompt: "{default}"
+```
+
+The ChatGPT prompt tells the model to return strict JSON with:
+
+```json
+{
+  "success": true,
+  "translation": "translated text",
+  "reason": "none"
+}
+```
+
+On failure, `success` is `false`, `translation` is `"none"`, and `reason` is one of `Detection`, `Identical`, `Guidelines`, or `General`.
+
+Use `chatGPTOverrideSystemPrompt` to customize the prompt for the built-in ChatGPT translator.
+
+## OpenAI Compatible Prompt
+
+```yaml
+openAICompatibleDefaultSystemPrompt: |
+  You are a JSON translation service for WorldwideChat.
+  ...
+
+openAICompatibleOverrideSystemPrompt: "{default}"
+```
+
+The OpenAI Compatible prompt uses the same strict JSON shape as ChatGPT. Use `openAICompatibleOverrideSystemPrompt` for OpenAI-compatible providers that need provider-specific wording.
+
+## Guidelines AI Prompt
+
+```yaml
+guidelinesAIDefaultPrompt: |
+  You are a guardrail program for WorldwideChat.
+  Decide whether the exact chat message can be translated under these guidelines.
+  Do not translate the message.
+  ...
+
+guidelinesAIOverridePrompt: "{default}"
+```
+
+Guidelines AI is optional and is controlled by `Translator.enableGuidelinesAIChecks` in `config.yml`. When enabled, it asks an AI model whether the exact message can be translated before WorldwideChat sends the translation request.
+
+For setup steps and recommended defaults, see [Setting up AI Guardrails](Setting-up-AI-Guardrails).
+
+The expected response is strict JSON:
+
+```json
+{
+  "translatable": true
+}
+```
+
+Use `guidelinesAIOverridePrompt` to customize the guardrail check. Guidelines AI is only available when an AI provider is enabled.
+
+## Ollama Prompt
+
+```yaml
+ollamaDefaultSystemPrompt: |
+  You are a JSON translation service for WorldwideChat.
+  ...
+
+ollamaOverrideSystemPrompt: "{default}"
+```
+
+The Ollama prompt asks the model to return strict JSON with:
+
+```json
+{
+  "success": true,
+  "reason": "none",
+  "output": "translated text"
+}
+```
+
+On failure, `success` is `false`, `output` is `"none"`, and `reason` is one of `Detection`, `Identical`, `Guidelines`, or `General`.
+
+Smaller or general-purpose local models may fail if they do not reliably return this JSON shape.
+
+## Supported AI Languages
+
+```yaml
+supportedLangs:
+  - "am"
+  - "ar"
+  - "bg"
+  - "bn"
+  - "bs"
+  - "ca"
+  - "cs"
+  - "da"
+  - "de"
+  - "en"
+  - "el"
+  - "es"
+  - "et"
+  - "fa"
+  - "fi"
+  - "fr"
+  - "gu"
+  - "hi"
+  - "hr"
+  - "hu"
+  - "hy"
+  - "id"
+  - "is"
+  - "it"
+  - "ja"
+  - "ka"
+  - "kk"
+  - "kn"
+  - "ko"
+  - "lt"
+  - "lv"
+  - "ml"
+  - "mk"
+  - "mn"
+  - "mr"
+  - "ms"
+  - "my"
+  - "nl"
+  - "no"
+  - "pa"
+  - "pl"
+  - "pt"
+  - "ro"
+  - "ru"
+  - "sk"
+  - "sl"
+  - "sq"
+  - "sr"
+  - "sv"
+  - "sw"
+  - "ta"
+  - "te"
+  - "th"
+  - "tl"
+  - "tr"
+  - "uk"
+  - "ur"
+  - "vi"
+  - "zh"
+```
+
+`supportedLangs` is the list of language codes WorldwideChat exposes for AI translators. On startup, WorldwideChat maps these codes to language names when possible. You can add or remove languages from `/wwcc` or by editing this list manually.

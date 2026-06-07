@@ -1,6 +1,6 @@
 Please note that the below settings can be modified via `/wwcc.`
 
-# WorldwideChat Per-Language Messages Configuration (v1.20.2)
+# WorldwideChat Per-Language Messages Configuration (v1.50)
 
 ## Overrides:
 

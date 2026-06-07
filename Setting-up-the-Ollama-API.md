@@ -1,43 +1,67 @@
-Ollama is the ninth service supported by WorldwideChat. It allows you to build your own translation service, similar to Libre Translate. The other major upside is that you can simply swap models on a whim if you gain access to more advanced hardware. This is great for both privacy enthusiasts and people who already have the necessary equipment.
+Ollama lets you run a local or self-hosted LLM translator for WorldwideChat. This is useful for privacy-focused servers, offline/local deployments, or servers that already have hardware for local inference.
 
-Llama is one of the most capable models (made by Meta) that can be ran on your local machine. We use a fine-tuned version of llama 3.1 by default that supports Structured JSON outputs. The model we default to is [Hermes 3, a finetune of Llama 3.1](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B). 
+WorldwideChat defaults to:
 
-The Ollama page we specifically use is https://ollama.com/finalend/hermes-3-llama-3.1:8b. Feel free to use a different distribution or upgrade to the 70B/405B models if you have the appropriate hardware.
+```yaml
+ollamaModel: hf.co/google/translategemma-4b-it
+```
 
-If you want to use Ollama, please follow their installation guides for your current platform:
+The model you choose must reliably return strict JSON. General chat models may translate well but still fail if they do not follow the required JSON response format.
 
----
-**Windows:**
-  - https://github.com/ollama/ollama/tree/main/docs/windows.md
+## Install Ollama
 
-**Linux:**
-  - https://github.com/ollama/ollama/tree/main/docs/linux.md 
+Follow the Ollama installation guide for your platform:
 
-**macOS:**
-  - Install homebrew from here: https://brew.sh/
-  - Then install Ollama: `brew install ollama`
----
+**Windows**
 
-On all three platforms, open your respective command interpreter and run two commands:
-  - `ollama serve` - Starts an Ollama instance accessible to your local machine. If you need a more advanced setup, please consult the documentation above. 
-  - `ollama pull <modelname>` - Pulls the model that you are currently using. If you don't run this command, Ollama will return an error and tell you to do this. Our current model is `finalend/hermes-3-llama-3.1:8b` - make sure you write this down for `ollamaModel`. **You only have to run this command once!**
+- https://github.com/ollama/ollama/tree/main/docs/windows.md
+
+**Linux**
+
+- https://github.com/ollama/ollama/tree/main/docs/linux.md
+
+**macOS**
+
+- Install Homebrew from https://brew.sh/
+- Install Ollama with `brew install ollama`
+
+## Start Ollama and Pull a Model
+
+Start Ollama:
+
+```bash
+ollama serve
+```
+
+Pull the model you want to use. The default model is Google's TranslateGemma model: https://huggingface.co/google/translategemma-4b-it.
+
+```bash
+ollama pull hf.co/google/translategemma-4b-it
+```
+
+You only need to pull a model once. If you choose a different model, use that model name for `ollamaModel`.
 
 ![](https://github.com/dominicfeliton/WorldwideChat/blob/c0731864f2425f53024865e62cf0d8c4078a511b/wiki/Ollama-Setup/Ollama-Pull.png)
 
-Ollama is now ready for requests! The default URL to access it is `http://localhost:11434` - make sure you write this down for `ollamaURL`. Note that this will **not** work without the `http://` prefix!
+Ollama's default local URL is:
+
+```text
+http://localhost:11434
+```
+
+Make sure the URL includes `http://`.
 
 ## Enabling Ollama in WorldwideChat
-_**If you do not want to use /wwcc, you can add these values manually:**_
 
-Go to the WorldwideChat plugin folder on your Minecraft server, and open `config.yml`.
-Scroll down to this section:
+You can configure Ollama from `/wwcc`, or edit `config.yml` manually:
 
-` useOllama: true `
+```yaml
+Translator:
+  useOllama: true
+  ollamaURL: http://localhost:11434
+  ollamaModel: hf.co/google/translategemma-4b-it
+```
 
-` ollamaURL: ` (<---- Paste your URL one space after the colon)
+Make sure `useOllama` is the only translator set to `true`. Multiple translators cannot be enabled at the same time.
 
-` ollamaModel: ` (<---- Paste your selected model one space after the colon)
-
-Make sure that _**ONLY**_ `useOllama` is set to `true`. Multiple translators cannot be enabled.
-
-And finally, restart your Minecraft server or reload the plugin.
+Restart your Minecraft server or reload WorldwideChat after changing the file.
