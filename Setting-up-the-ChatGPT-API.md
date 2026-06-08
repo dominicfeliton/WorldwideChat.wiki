@@ -52,7 +52,7 @@ If you change `chatGPTModel`, choose a model that supports structured JSON outpu
 
 ## Optional Guidelines AI Checks
 
-WorldwideChat can run a separate guardrail check before translation:
+WorldwideChat can run a separate guardrail check before translation. Guidelines AI is shared by ChatGPT, OpenAI Compatible, and Ollama; this section covers the ChatGPT configuration path:
 
 ```yaml
 Translator:
@@ -60,6 +60,6 @@ Translator:
   guidelinesAIModel: gpt-5.4-mini
 ```
 
-This is disabled by default. When enabled, WorldwideChat asks the configured Guidelines AI model whether the message can be translated before making the translation request. If `guidelinesAIModel` is cleared from `/wwcc`, WorldwideChat falls back to the active AI translator model.
+This is disabled by default. When enabled with ChatGPT active, WorldwideChat asks the configured Guidelines AI model whether the message can be translated before making the translation request. If `guidelinesAIModel` is cleared from `/wwcc`, WorldwideChat falls back to the active ChatGPT model.
 
 For the full guardrails setup guide, see [Setting up AI Guardrails](Setting-up-AI-Guardrails).

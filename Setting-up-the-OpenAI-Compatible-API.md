@@ -44,7 +44,7 @@ Restart your Minecraft server or reload WorldwideChat after changing the file.
 
 ## Optional Guidelines AI Checks
 
-OpenAI Compatible can also be used with Guidelines AI checks:
+OpenAI Compatible can also be used with Guidelines AI checks. Guidelines AI is shared by ChatGPT, OpenAI Compatible, and Ollama; this section covers the OpenAI Compatible configuration path:
 
 ```yaml
 Translator:

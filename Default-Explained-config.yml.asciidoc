@@ -44,12 +44,14 @@ General:
 
 `inputMethod` selects how `/wwcc` and other GUI text/number prompts collect input. Valid values are:
 
-| Value | Behavior |
-|---|---|
-| `auto` | Uses Paper dialogs on Paper/Folia `1.21.7+` when available; otherwise falls back to Bukkit conversations when available. |
-| `paper-dialog` | Requests Paper's dialog input backend. If unavailable, WorldwideChat falls back to the automatic choice. |
-| `conversation` | Requests Bukkit conversation input. This is the normal Spigot-compatible text prompt backend. |
-| `none` | Disables interactive text/number input prompts. |
+[cols="1,3",options="header"]
+|===
+| Value | Behavior
+| `auto` | Uses Paper dialogs on Paper/Folia `1.21.7+` when available; otherwise falls back to Bukkit conversations when available.
+| `paper-dialog` | Requests Paper's dialog input backend. If unavailable, WorldwideChat falls back to the automatic choice.
+| `conversation` | Requests Bukkit conversation input. This is the normal Spigot-compatible text prompt backend.
+| `none` | Disables interactive text/number input prompts.
+|===
 
 ## `Storage`
 
@@ -206,7 +208,7 @@ Translator:
 
 `enableGuidelinesAIChecks` enables a separate AI guardrail check before translation for AI providers. This is optional and is automatically disabled when no AI provider is active. Default is `false`.
 
-`guidelinesAIModel` is the model used by Guidelines AI checks. If cleared in `/wwcc`, WorldwideChat falls back to the active ChatGPT or OpenAI Compatible model.
+`guidelinesAIModel` is the model used by Guidelines AI checks. If set, WorldwideChat uses that model name exactly on the active AI provider. If cleared in `/wwcc`, WorldwideChat falls back to the active ChatGPT, OpenAI Compatible, or Ollama translation model.
 
 For setup steps and prompt customization, see [Setting up AI Guardrails](Setting-up-AI-Guardrails).
 

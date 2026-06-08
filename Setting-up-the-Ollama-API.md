@@ -65,3 +65,17 @@ Translator:
 Make sure `useOllama` is the only translator set to `true`. Multiple translators cannot be enabled at the same time.
 
 Restart your Minecraft server or reload WorldwideChat after changing the file.
+
+## Optional Guidelines AI Checks
+
+Ollama can also run the optional Guidelines AI pre-check before translation:
+
+```yaml
+Translator:
+  enableGuidelinesAIChecks: false
+  guidelinesAIModel: gpt-5.4-mini
+```
+
+This is disabled by default. If `guidelinesAIModel` is cleared from `/wwcc`, WorldwideChat uses `ollamaModel`.
+
+For the full guardrails setup guide, see [Setting up AI Guardrails](Setting-up-AI-Guardrails).

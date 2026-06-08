@@ -28,7 +28,7 @@ Translator:
   guidelinesAIModel: gpt-5.4-mini
 ```
 
-Guidelines AI only works when an AI provider is enabled. It uses ChatGPT or OpenAI Compatible provider settings. If `guidelinesAIModel` is blank or cleared from `/wwcc`, WorldwideChat falls back to the active AI translator model.
+Guidelines AI only works when a supported AI provider is enabled. It supports ChatGPT, OpenAI Compatible, and Ollama, and uses the active provider's endpoint and model namespace. If `guidelinesAIModel` is set, WorldwideChat uses that model name exactly on the active provider. If `guidelinesAIModel` is blank or cleared from `/wwcc`, WorldwideChat falls back to the active AI translator model.
 
 Restart your Minecraft server or reload WorldwideChat after changing `config.yml`.
 
@@ -75,6 +75,8 @@ WorldwideChat expects strict JSON:
   "translatable": true
 }
 ```
+
+For Ollama, this must be the raw model response body. Do not wrap it in Markdown, explanatory prose, or a larger object.
 
 Use `{"translatable": false}` only when the whole message should be rejected for `Guidelines`.
 

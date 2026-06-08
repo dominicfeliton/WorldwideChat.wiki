@@ -84,7 +84,7 @@ guidelinesAIDefaultPrompt: |
 guidelinesAIOverridePrompt: "{default}"
 ```
 
-Guidelines AI is optional and is controlled by `Translator.enableGuidelinesAIChecks` in `config.yml`. When enabled, it asks an AI model whether the exact message can be translated before WorldwideChat sends the translation request.
+Guidelines AI is optional and is controlled by `Translator.enableGuidelinesAIChecks` in `config.yml`. When enabled with ChatGPT, OpenAI Compatible, or Ollama, it asks an AI model whether the exact message can be translated before WorldwideChat sends the translation request.
 
 For setup steps and recommended defaults, see [Setting up AI Guardrails](Setting-up-AI-Guardrails).
 
@@ -96,7 +96,7 @@ The expected response is strict JSON:
 }
 ```
 
-Use `guidelinesAIOverridePrompt` to customize the guardrail check. Guidelines AI is only available when an AI provider is enabled.
+Use `guidelinesAIOverridePrompt` to customize the guardrail check. Guidelines AI is only available when a supported AI provider is enabled.
 
 ## Ollama Prompt
 
